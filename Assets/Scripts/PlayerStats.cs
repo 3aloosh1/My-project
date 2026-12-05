@@ -42,7 +42,10 @@ public float immunityDuration = 1.5f;
             sr.enabled = true;
         }
     }
-    scoreUI.text=" "+ score;
+    if (scoreUI != null)
+{
+    scoreUI.text = " " + score;
+}
     }
     void SpriteFlicker()
 {
