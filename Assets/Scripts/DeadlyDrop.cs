@@ -18,13 +18,12 @@ public class DeadlyDrop : MonoBehaviour
     //function that executes upon trigger (when something collides with the spikes)
 void OnTriggerEnter2D(Collider2D other)
 {
-    if (other.tag == "Player")
+    if (other.CompareTag("Player"))
     {
-        //if the collider of the object whose name is Sonic GameObjects touches the spike collider
+        FindObjectOfType<LevelManager>().CurrentCheckpoint = gameObject;
 
-        FindObjectOfType<LevelManager>().RespawnPlayer();
-
-        //go to the Level Manager script, and execute the Respawn Player function
+        Debug.Log("CHECKPOINT ACTIVATED: " + gameObject.name);
     }
 }
+
 }

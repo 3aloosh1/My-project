@@ -7,10 +7,13 @@ public class EnemyController : MonoBehaviour
  public float maxSpeed = 2;
 public int damage = 1;
 public SpriteRenderer sr;
+public int maxHealth = 30;
+private int currentHealth;
     // Start is called before the first frame update
     void Start()
     {
             sr = GetComponent<SpriteRenderer>();
+            currentHealth = maxHealth;
 
     }
 public void Flip()
@@ -33,4 +36,15 @@ void OnTriggerEnter2D(Collider2D other)
     {
         
     }
+    public void TakeDamage(int damageAmount)
+{
+    currentHealth -= damageAmount;
+
+    Debug.Log("Enemy Health: " + currentHealth);
+
+    if (currentHealth <= 0)
+    {
+        Destroy(gameObject);
+    }
+}
 }

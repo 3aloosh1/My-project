@@ -8,7 +8,7 @@ public class LevelManager : MonoBehaviour
   
       void Start()
     {
-        CurrentCheckpoint = null;
+   
     }
 
     // Update is called once per frame

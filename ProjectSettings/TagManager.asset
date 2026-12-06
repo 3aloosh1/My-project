@@ -46,6 +46,9 @@ TagManager:
   - name: Background
     uniqueID: 3041797813
     locked: 0
+  - name: decortion
+    uniqueID: 1610251169
+    locked: 0
   - name: platform
     uniqueID: 1341588621
     locked: 0
