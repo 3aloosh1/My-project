@@ -1,3 +1,4 @@
+
 using UnityEngine;
 
 public class PlayerProjectile : MonoBehaviour
@@ -20,22 +21,39 @@ public class PlayerProjectile : MonoBehaviour
     }
 
     private void OnTriggerEnter2D(Collider2D other)
-{
-    EnemyController enemy = other.GetComponentInParent<EnemyController>();
-
-    if (enemy != null)
     {
-        enemy.TakeDamage(damage);
-        Destroy(gameObject);
-        return;
-    }
+        Debug.Log("BULLET COLLIDED WITH: " + other.name);
 
-    ThornTurret turret = other.GetComponentInParent<ThornTurret>();
+        // Check Sentinel Mob
+        SentinelMob sentinel = other.GetComponentInParent<SentinelMob>();
 
-    if (turret != null)
-    {
-        turret.TakeDamage(damage);
-        Destroy(gameObject);
+        if (sentinel != null)
+        {
+            Debug.Log("BULLET HIT SENTINEL!");
+            sentinel.TakeDamage(damage);
+            Destroy(gameObject);
+            return;
+        }
+
+        // Check regular enemy
+        EnemyController enemy = other.GetComponentInParent<EnemyController>();
+
+        if (enemy != null)
+        {
+            Debug.Log("BULLET HIT ENEMY!");
+            enemy.TakeDamage(damage);
+            Destroy(gameObject);
+            return;
+        }
+
+        // Check Thorn Turret
+        ThornTurret turret = other.GetComponentInParent<ThornTurret>();
+
+        if (turret != null)
+        {
+            Debug.Log("BULLET HIT TURRET!");
+            turret.TakeDamage(damage);
+            Destroy(gameObject);
+        }
     }
-}
 }
