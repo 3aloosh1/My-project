@@ -17,78 +17,53 @@ public class PlayerController : MonoBehaviour
     public LayerMask ground;
 
     private Animator anim;
+    private Rigidbody2D rb;
+    private SpriteRenderer sr;
+
     private bool Ground;
 
     void Start()
     {
         anim = GetComponent<Animator>();
+        rb = GetComponent<Rigidbody2D>();
+        sr = GetComponent<SpriteRenderer>();
     }
 
     void Update()
     {
-        // Check if the player is on the ground
-       
-
         // Jump
-        if (Input.GetKeyDown(Spacebar))
+        if (Input.GetKeyDown(Spacebar) && Ground)
         {
-            if (Ground)
-            {
-                GetComponent<Rigidbody2D>().velocity =
-                    new Vector2(
-                        GetComponent<Rigidbody2D>().velocity.x,
-                        jumpHeight
-                    );
-            }
+            rb.velocity = new Vector2(rb.velocity.x, jumpHeight);
         }
 
         // Move left
         if (Input.GetKey(L))
         {
-            GetComponent<Rigidbody2D>().velocity =
-                new Vector2(
-                    -moveSpeed,
-                    GetComponent<Rigidbody2D>().velocity.y
-                );
-
-            GetComponent<SpriteRenderer>().flipX = true;
+            rb.velocity = new Vector2(-moveSpeed, rb.velocity.y);
+            sr.flipX = true;
         }
 
         // Move right
         if (Input.GetKey(R))
         {
-            GetComponent<Rigidbody2D>().velocity =
-                new Vector2(
-                    moveSpeed,
-                    GetComponent<Rigidbody2D>().velocity.y
-                );
-
-            GetComponent<SpriteRenderer>().flipX = false;
+            rb.velocity = new Vector2(moveSpeed, rb.velocity.y);
+            sr.flipX = false;
         }
 
-        // Run and Idle animations
-        anim.SetFloat(
-            "speed",
-            Mathf.Abs(GetComponent<Rigidbody2D>().velocity.x)
-        );
-
-        // Jump and Fall animations
-        anim.SetFloat(
-            "Height",
-            GetComponent<Rigidbody2D>().velocity.y
-        );
-
-        // Check if the player is grounded for animations
+        // Animator parameters
+        anim.SetFloat("speed", Mathf.Abs(rb.velocity.x));
+        anim.SetFloat("Height", rb.velocity.y);
         anim.SetBool("Ground", Ground);
     }
 
-    void FixedUpdate(){
-
- Ground = Physics2D.OverlapCircle(
+    void FixedUpdate()
+    {
+        Ground = Physics2D.OverlapCircle(
             groundCheck.position,
             groundRadius,
             ground
         );
-
     }
 }
+
