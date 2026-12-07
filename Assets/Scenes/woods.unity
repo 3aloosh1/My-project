@@ -1353,9 +1353,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   moveSpeed: 8
   jumpHeight: 8
-  Spacebar: 273
-  L: 276
-  R: 275
+  Spacebar: 119
+  L: 97
+  R: 100
   groundCheck: {fileID: 871324867}
   groundRadius: 0.4
   ground:

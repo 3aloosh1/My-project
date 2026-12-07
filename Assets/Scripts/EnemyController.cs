@@ -24,7 +24,9 @@ void OnTriggerEnter2D(Collider2D other)
 {
     if (other.tag == "Player")
     {
-        FindObjectOfType<PlayerStats>().TakeDamage(damage);
+        PlayerStats stats = FindObjectOfType<PlayerStats>();
+        if (stats != null)
+            stats.TakeDamage(damage);
         Flip();
     }
     else if (other.tag == "Wall")

@@ -12,13 +12,23 @@ public class SentinelMob : MonoBehaviour
 
     [Header("Attack")]
     public int damage = 1;
+    public float meleeRange = 1.2f;
+    public float attackCooldown = 1.5f;
+    private float nextAttackTime;
+
     [Header("Health")]
     public int maxHealth = 50;
     private int currentHealth;
 
+    [Header("Damage Feedback")]
+    public Color hitFlashColor = Color.red;
+    public float hitFlashDuration = 0.08f;
+
     private Transform player;
     private Rigidbody2D rb;
     private Animator animator;
+    private SpriteRenderer sr;
+    private CameraFollow cameraFollow;
 
     private Vector2 startPosition;
     private int direction = 1;
@@ -30,6 +40,9 @@ public class SentinelMob : MonoBehaviour
 
         rb = GetComponent<Rigidbody2D>();
         animator = GetComponent<Animator>();
+        sr = GetComponent<SpriteRenderer>();
+        if (Camera.main != null)
+            cameraFollow = Camera.main.GetComponent<CameraFollow>();
 
         startPosition = transform.position;
 
@@ -56,8 +69,25 @@ public class SentinelMob : MonoBehaviour
                 direction = 1;
         }
 
+        if (chasing && distance <= meleeRange && Time.time >= nextAttackTime)
+        {
+            Attack();
+        }
+
         if (animator != null)
             animator.SetBool("Walking", true);
+    }
+
+    void Attack()
+    {
+        nextAttackTime = Time.time + attackCooldown;
+
+        if (animator != null)
+            animator.SetTrigger("Attack");
+
+        PlayerStats stats = player.GetComponent<PlayerStats>();
+        if (stats != null)
+            stats.TakeDamage(damage);
     }
 
     void FixedUpdate()
@@ -82,25 +112,18 @@ public class SentinelMob : MonoBehaviour
         transform.localScale = scale;
     }
 
-    private void OnCollisionEnter2D(Collision2D collision)
-    {
-        if (collision.gameObject.CompareTag("Player"))
-        {
-            PlayerStats stats = collision.gameObject.GetComponent<PlayerStats>();
-
-            if (stats != null)
-                stats.TakeDamage(damage);
-        }
-    }
     public void TakeDamage(int damageAmount)
 {
     currentHealth -= damageAmount;
 
     Debug.Log("Sentinel Health: " + currentHealth);
 
+    if (sr != null)
+        StartCoroutine(FlashEffect.Flash(sr, hitFlashColor, hitFlashDuration));
+
     if (currentHealth <= 0)
     {
-        Destroy(gameObject);
+        Die();
     }
 }
 private void Die()
@@ -117,6 +140,9 @@ foreach (Collider2D col in colliders)
     {
         animator.SetTrigger("Death");
     }
+
+    if (cameraFollow != null)
+        cameraFollow.Shake(0.2f, 0.1f);
 
     rb.velocity = Vector2.zero;
     enabled = false;

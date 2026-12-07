@@ -19,6 +19,10 @@ public class ThornTurret : MonoBehaviour
     [Header("Animation")]
     public Animator animator;
 
+    [Header("Damage Feedback")]
+    public Color hitFlashColor = Color.red;
+    public float hitFlashDuration = 0.08f;
+
     private int currentHealth;
     private float nextAttackTime;
     private bool isDead;
@@ -27,6 +31,7 @@ public class ThornTurret : MonoBehaviour
     public Sprite restoredSprite;
    public float restoredScale = 0.02f;
     private SpriteRenderer spriteRenderer;
+    private CameraFollow cameraFollow;
     private bool isRestored = false;
     [Header("Friendly Follow")]
     public float followSpeed = 3f;
@@ -42,6 +47,8 @@ public class ThornTurret : MonoBehaviour
         currentHealth = maxHealth;
         nextAttackTime = Time.time;
         spriteRenderer = GetComponent<SpriteRenderer>();
+        if (Camera.main != null)
+            cameraFollow = Camera.main.GetComponent<CameraFollow>();
     }
 
     void Update()
@@ -131,6 +138,9 @@ public class ThornTurret : MonoBehaviour
 
         Debug.Log("Turret Health: " + currentHealth);
 
+        if (spriteRenderer != null)
+            StartCoroutine(FlashEffect.Flash(spriteRenderer, hitFlashColor, hitFlashDuration));
+
         if (currentHealth <= 0)
         {
             Die();
@@ -149,6 +159,9 @@ public class ThornTurret : MonoBehaviour
 
     if (animator != null)
         animator.SetTrigger("Death");
+
+    if (cameraFollow != null)
+        cameraFollow.Shake(0.2f, 0.1f);
 
    Invoke(nameof(RestoreTurret), 1.8f);
 }
