@@ -8,7 +8,7 @@ namespace Bloomfall.DrownedGarden
     {
         public Transform Target;
         public float CameraSpeed = 6f;
-        public float minX = -.5f, maxX = 70f;
+        public float minX = -.8f, maxX = 70.35f;
         public float minY = .55f, maxY = 1.65f;
         public Transform parallaxBackdrop;
         [Range(0, 1)] public float parallaxAmount = .39f;

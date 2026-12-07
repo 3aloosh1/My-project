@@ -6,7 +6,7 @@ namespace Bloomfall.DrownedGarden
     public sealed class CameraZoom : MonoBehaviour
     {
         public float ZoomSpeed = 7f;
-        public float minZoom = 4.5f, maxZoom = 7.4f;
+        public float minZoom = 5f, maxZoom = 5.8f;
         public float scrollSensitivity = 3f;
 
         private Camera view;

@@ -33,10 +33,10 @@ namespace Bloomfall.DrownedGarden
             var camera = cameraObject.AddComponent<Camera>();
             cameraObject.AddComponent<AudioListener>();
             camera.orthographic = true;
-            camera.orthographicSize = 6.4f;
+            camera.orthographicSize = 5.4f;
             camera.clearFlags = CameraClearFlags.SolidColor;
             camera.backgroundColor = new Color(.024f, .081f, .17f);
-            camera.transform.position = new Vector3(10.8f, 1.22f, -10);
+            camera.transform.position = new Vector3(9f, 1.1f, -10);
             level.followCamera = camera;
             level.backdrop = Sprite("Parallax ruins", "RuinsBackground", landscape, 34.5f, 1.1f, 86, 24, -25);
             level.backdrop.color = new Color(.62f, .64f, .82f);
@@ -187,6 +187,8 @@ namespace Bloomfall.DrownedGarden
             level.playerStats = level.aren.GetComponent<PlayerStats>();
             var follow = cameraObject.AddComponent<CameraFollow>();
             follow.Target = level.aren.transform;
+            follow.minX = -.8f;
+            follow.maxX = 70.35f;
             follow.parallaxBackdrop = level.backdrop.transform;
             cameraObject.AddComponent<CameraZoom>();
             level.aren.arenaLift = level.arenaLift;
@@ -404,6 +406,9 @@ namespace Bloomfall.DrownedGarden
 
         private static void Platform(Transform parent, string name, float from, float to, float height, float depth)
         {
+            // Continue the masonry below the waterline so raised route sections
+            // read as anchored ruins instead of detached floating blocks.
+            depth = Mathf.Max(depth, height + 4.5f);
             float width = to - from;
             float center = (from + to) * .5f;
             var root = Object(name, parent, center, height);

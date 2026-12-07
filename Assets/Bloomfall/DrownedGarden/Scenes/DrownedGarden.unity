@@ -629,7 +629,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 113}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 10.8, y: 1.22, z: -10}
+  m_LocalPosition: {x: 9, y: 1.1, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -663,7 +663,7 @@ Camera:
   far clip plane: 1000
   field of view: 60
   orthographic: 1
-  orthographic size: 6.4
+  orthographic size: 5.4
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -797,7 +797,7 @@ Transform:
   m_GameObject: {fileID: 120}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 4.275, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 1, y: 1.153846, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 124}
@@ -3830,7 +3830,7 @@ Transform:
   m_GameObject: {fileID: 228}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 12.375, y: 0.77, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 1, y: 1.646875, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 232}
@@ -4568,7 +4568,7 @@ Transform:
   m_GameObject: {fileID: 255}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 17.5, y: 1.65, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 1, y: 1.397727, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 259}
@@ -6639,7 +6639,7 @@ Transform:
   m_GameObject: {fileID: 330}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 27.375, y: 0.97, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 1, y: 1.478378, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 334}
@@ -8285,7 +8285,7 @@ Transform:
   m_GameObject: {fileID: 390}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 36.35, y: 0.21, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 1, y: 1.405970, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 394}
@@ -9023,7 +9023,7 @@ Transform:
   m_GameObject: {fileID: 417}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 45.15, y: 2.55, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 1, y: 1.468750, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 421}
@@ -34709,8 +34709,8 @@ MonoBehaviour:
   m_EditorClassIdentifier:
   Target: {fileID: 1058}
   CameraSpeed: 6
-  minX: -0.5
-  maxX: 70
+  minX: -0.8
+  maxX: 70.35
   minY: 0.55
   maxY: 1.65
   parallaxBackdrop: {fileID: 118}
@@ -34728,8 +34728,8 @@ MonoBehaviour:
   m_Name:
   m_EditorClassIdentifier:
   ZoomSpeed: 7
-  minZoom: 4.5
-  maxZoom: 7.4
+  minZoom: 5
+  maxZoom: 5.8
   scrollSensitivity: 3
 
 --- !u!114 &12002
