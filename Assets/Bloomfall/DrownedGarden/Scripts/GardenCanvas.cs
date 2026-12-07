@@ -1,0 +1,143 @@
+using System.Collections;
+using TMPro;
+using UnityEngine;
+using UnityEngine.UI;
+using UnityEngine.Events;
+using UnityEngine.EventSystems;
+
+namespace Bloomfall.DrownedGarden
+{
+    public sealed class GardenCanvas : MonoBehaviour
+    {
+        public RectTransform canvasRect;
+        public GameObject hud, bossHealth, dialoguePanel;
+        public Image healthFill, bossHealthFill;
+        public TextMeshProUGUI pearlCounter, playerStatus, objective, prompt, notice;
+        public TextMeshProUGUI dialogueText, nextLabel;
+        public GameObject pausePanel, resultsPanel;
+        public TextMeshProUGUI finalScore;
+        public Button nextButton, continueButton, replayButton;
+        public Button resumeButton, checkpointButton, restartChapterButton;
+
+        private GardenLevel level;
+        private Coroutine typing;
+        private static readonly WaitForSecondsRealtime LetterDelay = new WaitForSecondsRealtime(.02f);
+
+        public void Bind(GardenLevel garden)
+        {
+            level = garden;
+            EnsureClick(nextButton, NextSentence);
+            EnsureClick(continueButton, ContinueGame);
+            EnsureClick(replayButton, RestartChapter);
+            EnsureClick(resumeButton, ResumeGame);
+            EnsureClick(checkpointButton, RetryCheckpoint);
+            EnsureClick(restartChapterButton, RestartChapter);
+        }
+
+        private void EnsureClick(Button button, UnityAction action)
+        {
+            for (int i = 0; i < button.onClick.GetPersistentEventCount(); i++)
+            {
+                if (button.onClick.GetPersistentTarget(i) == this &&
+                    button.onClick.GetPersistentMethodName(i) == action.Method.Name &&
+                    button.onClick.GetPersistentListenerState(i) != UnityEventCallState.Off) return;
+            }
+            button.onClick.AddListener(action);
+        }
+
+        private static void EnablePointer()
+        {
+            Cursor.lockState = CursorLockMode.None;
+            Cursor.visible = true;
+            if (EventSystem.current) EventSystem.current.SetSelectedGameObject(null);
+        }
+
+        public void RefreshHud(bool visible, int pearls, int health, int lives, bool bow,
+            string currentObjective, bool bossActive, float bossFraction)
+        {
+            hud.SetActive(visible);
+            if (!visible) return;
+            pearlCounter.SetText("{0}", pearls);
+            healthFill.fillAmount = health / 3f;
+            playerStatus.SetText(bow ? "{0} lives   Bow" : "{0} lives   Sword", lives);
+            objective.text = currentObjective;
+            bossHealth.SetActive(bossActive);
+            if (bossActive) bossHealthFill.fillAmount = bossFraction;
+        }
+
+        public void RefreshGuidance(string interaction, string message, Vector2 screenPoint)
+        {
+            notice.gameObject.SetActive(message.Length > 0);
+            notice.text = message;
+            prompt.gameObject.SetActive(interaction.Length > 0);
+            if (interaction.Length == 0) return;
+
+            prompt.text = "E  " + interaction;
+            RectTransformUtility.ScreenPointToLocalPointInRectangle(canvasRect, screenPoint, null, out Vector2 point);
+            Rect bounds = canvasRect.rect;
+            point.x = Mathf.Clamp(point.x, bounds.xMin + 185, bounds.xMax - 185);
+            point.y = Mathf.Clamp(point.y, bounds.yMin + 52, bounds.yMax - 97);
+            prompt.rectTransform.anchoredPosition = point;
+        }
+
+        public void RefreshMenus(bool paused, bool finished, int pearls, int flowers, bool nextScene)
+        {
+            if ((paused && !pausePanel.activeSelf) || (finished && !resultsPanel.activeSelf))
+                EnablePointer();
+            pausePanel.SetActive(paused);
+            resultsPanel.SetActive(finished);
+            if (!finished) return;
+            finalScore.SetText("{0} pearls, {1} bloom flowers", pearls, flowers);
+            continueButton.gameObject.SetActive(nextScene);
+            replayButton.GetComponent<RectTransform>().anchoredPosition = new Vector2(0, nextScene ? -93 : -68);
+        }
+
+        public void ResumeGame() => level.Resume();
+        public void RetryCheckpoint() => level.Restart(false);
+        public void RestartChapter() => level.Restart(true);
+        public void ContinueGame() => level.Continue();
+
+        public void ShowDialogue(string sentence, bool last)
+        {
+            StopTyping();
+            dialoguePanel.SetActive(true);
+            EnablePointer();
+            nextLabel.text = last ? "Take the Trident" : "Next";
+            dialogueText.text = sentence;
+            dialogueText.maxVisibleCharacters = 0;
+            dialogueText.ForceMeshUpdate();
+            typing = StartCoroutine(TypeSentence(dialogueText.textInfo.characterCount));
+        }
+
+        public void HideDialogue()
+        {
+            StopTyping();
+            dialoguePanel.SetActive(false);
+        }
+
+        public void NextSentence()
+        {
+            if (!level || !dialoguePanel.activeSelf) return;
+            StopTyping();
+            level.AdvanceDialogue();
+        }
+
+        private IEnumerator TypeSentence(int count)
+        {
+            for (int i = 1; i <= count; i++)
+            {
+                dialogueText.maxVisibleCharacters = i;
+                yield return LetterDelay;
+            }
+            typing = null;
+        }
+
+        private void StopTyping()
+        {
+            if (typing == null) return;
+            StopCoroutine(typing);
+            typing = null;
+        }
+    }
+}
+
