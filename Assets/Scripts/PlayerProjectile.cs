@@ -24,6 +24,15 @@ public class PlayerProjectile : MonoBehaviour
     {
         Debug.Log("BULLET COLLIDED WITH: " + other.name);
 
+        // The Storm Bird is an EnemyController too, so check its boss phase first.
+        StormBird stormBird = other.GetComponentInParent<StormBird>();
+        if (stormBird != null)
+        {
+            stormBird.TakeDamage(damage);
+            Destroy(gameObject);
+            return;
+        }
+
         // Check Sentinel Mob
         SentinelMob sentinel = other.GetComponentInParent<SentinelMob>();
 

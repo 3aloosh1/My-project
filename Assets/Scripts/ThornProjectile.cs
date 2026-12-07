@@ -29,12 +29,14 @@ public class ThornProjectile : MonoBehaviour
     {
         if (other.CompareTag("Player"))
         {
-            PlayerStats playerStats =
-                other.GetComponent<PlayerStats>();
-
-            if (playerStats != null)
+            PlayerHealth playerHealth = other.GetComponent<PlayerHealth>();
+            if (playerHealth != null)
+                playerHealth.TakeDamage(damage);
+            else
             {
-                playerStats.TakeDamage(damage);
+                PlayerStats playerStats = other.GetComponent<PlayerStats>();
+                if (playerStats != null)
+                    playerStats.TakeDamage(damage);
             }
 
             Destroy(gameObject);

@@ -17,4 +17,7 @@ EditorBuildSettings:
   - enabled: 0
     path: Assets/Scenes/Cave.unity
     guid: a0c2d6e7048d6c0408cb2301d465d00b
+  - enabled: 1
+    path: Assets/Scenes/SKY GARDEN.unity
+    guid: 84c9b3e42e84db54193a57d4cd747434
   m_configObjects: {}

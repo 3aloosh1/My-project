@@ -7,6 +7,7 @@ using TMPro;
 public class PlayerStats : MonoBehaviour
 {
 public int health = 3;
+public int maxHealth = 3;
 public int lives = 3;
 public static int score = 0;
 public static bool Seed = false ;

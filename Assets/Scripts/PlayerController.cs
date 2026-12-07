@@ -21,6 +21,7 @@ public class PlayerController : MonoBehaviour
     private SpriteRenderer sr;
 
     private bool Ground;
+    private readonly ContactPoint2D[] contacts = new ContactPoint2D[8];
 
     void Start()
     {
@@ -59,11 +60,30 @@ public class PlayerController : MonoBehaviour
 
     void FixedUpdate()
     {
-        Ground = Physics2D.OverlapCircle(
-            groundCheck.position,
-            groundRadius,
-            ground
-        );
+        if (groundCheck != null)
+        {
+            Ground = Physics2D.OverlapCircle(
+                groundCheck.position,
+                groundRadius,
+                ground
+            );
+            return;
+        }
+
+        Ground = false;
+        Collider2D playerCollider = GetComponent<Collider2D>();
+        if (playerCollider == null)
+            return;
+
+        int contactCount = playerCollider.GetContacts(contacts);
+        for (int i = 0; i < contactCount; i++)
+        {
+            if (!contacts[i].collider.isTrigger && contacts[i].normal.y > 0.5f)
+            {
+                Ground = true;
+                break;
+            }
+        }
     }
 }
 

@@ -18,15 +18,22 @@ private int currentHealth;
     }
 public void Flip()
 {
-    sr.flipX = !sr.flipX;
+    if (sr != null)
+        sr.flipX = !sr.flipX;
 }
 void OnTriggerEnter2D(Collider2D other)
 {
     if (other.tag == "Player")
     {
-        PlayerStats stats = FindObjectOfType<PlayerStats>();
-        if (stats != null)
-            stats.TakeDamage(damage);
+        PlayerHealth playerHealth = other.GetComponent<PlayerHealth>();
+        if (playerHealth != null)
+            playerHealth.TakeDamage(damage);
+        else
+        {
+            PlayerStats stats = other.GetComponent<PlayerStats>();
+            if (stats != null)
+                stats.TakeDamage(damage);
+        }
         Flip();
     }
     else if (other.tag == "Wall")
@@ -40,6 +47,9 @@ void OnTriggerEnter2D(Collider2D other)
     }
     public void TakeDamage(int damageAmount)
 {
+    if (damageAmount <= 0)
+        return;
+
     currentHealth -= damageAmount;
 
     Debug.Log("Enemy Health: " + currentHealth);
