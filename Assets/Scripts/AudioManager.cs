@@ -36,10 +36,10 @@ public class AudioManager : MonoBehaviour
             PlayMusic(overworldMusic);
     }
 
-    public void PlayMusicSFX(AudioClip clip)
+    public void PlayMusicSFX(AudioClip clip, float volumeScale = 1f)
     {
         if (sfxSource != null && clip != null)
-            sfxSource.PlayOneShot(clip);
+            sfxSource.PlayOneShot(clip, volumeScale);
     }
 
     public void PlayRandomSFX(params AudioClip[] clips)

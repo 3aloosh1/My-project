@@ -159,7 +159,7 @@ public class FrozenSanctuaryManager : MonoBehaviour
     {
         iceFlowerCount++;
         score += flowerScoreValue;
-        AudioManager.Instance?.PlayMusicSFX(flowerSound);
+        AudioManager.Instance?.PlayMusicSFX(flowerSound, 1.35f);
         hud.ShowFlower(flowerName, icon);
     }
 
@@ -175,7 +175,7 @@ public class FrozenSanctuaryManager : MonoBehaviour
     {
         if (RunEnded || !guardianRestored) return false;
         seedCollected = true;
-        AudioManager.Instance?.PlayMusicSFX(seedSound);
+        AudioManager.Instance?.PlayMusicSFX(seedSound, 1.35f);
         playerBody.velocity = Vector2.zero;
         FrozenSanctuaryGameplay player = aren.GetComponent<FrozenSanctuaryGameplay>();
         player.ResetAfterRespawn();

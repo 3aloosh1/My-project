@@ -226,7 +226,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
-  m_AnchoredPosition: {x: 325, y: 0}
+  m_AnchoredPosition: {x: 365, y: 0}
   m_SizeDelta: {x: 175, y: 54}
   m_Pivot: {x: 0, y: 0.5}
 --- !u!222 &104930527
@@ -1521,8 +1521,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
-  m_AnchoredPosition: {x: 514, y: 0}
-  m_SizeDelta: {x: 470, y: 54}
+  m_AnchoredPosition: {x: 585, y: 0}
+  m_SizeDelta: {x: 260, y: 54}
   m_Pivot: {x: 0, y: 0.5}
 --- !u!1 &333490452
 GameObject:
@@ -3494,6 +3494,7 @@ GameObject:
   - component: {fileID: 924539364}
   - component: {fileID: 924539363}
   - component: {fileID: 2200000301}
+  - component: {fileID: 2200000371}
   m_Layer: 0
   m_Name: sacred_crystal_flower
   m_TagString: Untagged
@@ -3579,6 +3580,7 @@ GameObject:
   - component: {fileID: 987959750}
   - component: {fileID: 987959749}
   - component: {fileID: 2200000300}
+  - component: {fileID: 2200000370}
   m_Layer: 0
   m_Name: First Crystal Flower
   m_TagString: Untagged
@@ -4336,7 +4338,7 @@ MonoBehaviour:
   snowflakeSounds:
   - {fileID: 8300000, guid: 24950b3009b05626936cb9baebfa282d, type: 3}
   - {fileID: 8300000, guid: 86d1f4ecde595aaca1bb3791924cb218, type: 3}
-  flowerSound: {fileID: 8300000, guid: 52dc420237270eca1cc1669feb3027f3, type: 3}
+  flowerSound: {fileID: 8300000, guid: b2163659324ba82a4cecb50d5e5c765e, type: 3}
   seedSound: {fileID: 8300000, guid: b2163659324ba82a4cecb50d5e5c765e, type: 3}
   checkpointSound: {fileID: 8300000, guid: 553cd69a9f48f764cb7b4aaca1dffd99, type: 3}
   hurtSound: {fileID: 8300000, guid: 0a7598c2d88d8b4218ff7636abc3868a, type: 3}
@@ -4782,11 +4784,11 @@ RectTransform:
   m_Father: {fileID: 490169704}
   m_RootOrder: 3
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 1}
-  m_AnchorMax: {x: 0.5, y: 1}
-  m_AnchoredPosition: {x: 0, y: -105}
-  m_SizeDelta: {x: 1110, y: 205}
-  m_Pivot: {x: 0.5, y: 1}
+  m_AnchorMin: {x: 0.1, y: 0.04}
+  m_AnchorMax: {x: 0.9, y: 0.27}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1487674299
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6598,7 +6600,7 @@ Camera:
   far clip plane: 1000
   field of view: 60
   orthographic: 1
-  orthographic size: 2125
+  orthographic size: 2250
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -6644,7 +6646,7 @@ MonoBehaviour:
   target: {fileID: 535493216}
   cameraSpeed: 9
   offset: {x: 0, y: 320, z: -10}
-  targetZoom: 2125
+  targetZoom: 2250
   zoomSpeed: 440
   minZoom: 1600
   maxZoom: 2500
@@ -9602,3 +9604,35 @@ MonoBehaviour:
   caveMusic: {fileID: 0}
   variousSFX: []
   musicOnlyInStartingScene: 1
+--- !u!58 &2200000370
+CircleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 987959748}
+  m_Enabled: 1
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_UsedByComposite: 0
+  m_Offset: {x: 0, y: 0}
+  serializedVersion: 2
+  m_Radius: 5.2
+--- !u!58 &2200000371
+CircleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 924539362}
+  m_Enabled: 1
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_UsedByComposite: 0
+  m_Offset: {x: 0, y: 0}
+  serializedVersion: 2
+  m_Radius: 5.2

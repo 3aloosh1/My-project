@@ -59,7 +59,7 @@ public class FrozenHUDController : MonoBehaviour
 
         healthText.text = $"LIVES {manager.playerLives}";
         snowflakesText.text = $"SNOWFLAKES {manager.snowflakeCount}";
-        flowerText.text = $"FLOWERS {manager.iceFlowerCount}  ·  {manager.iceFlowerCount * manager.flowerScoreValue} PTS";
+        flowerText.text = $"FLOWERS {manager.iceFlowerCount}";
         bool showGuardian = !manager.RunEnded && manager.aren.transform.position.x >= 23500f;
         guardianText.gameObject.SetActive(showGuardian);
         if (showGuardian)

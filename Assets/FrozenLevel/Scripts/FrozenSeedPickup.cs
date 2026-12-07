@@ -10,4 +10,10 @@ public class FrozenSeedPickup : MonoBehaviour
         GetComponent<Collider2D>().enabled = false;
         GetComponent<Animator>().SetTrigger("Collected");
     }
+
+    // Called by the collection clip after the pulse finishes.
+    void HideCollectedSeed()
+    {
+        gameObject.SetActive(false);
+    }
 }
