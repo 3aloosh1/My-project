@@ -26667,8 +26667,8 @@ GameObject:
   - component: {fileID: 1059}
   - component: {fileID: 1060}
   - component: {fileID: 1061}
-  m_Layer: 0
   - component: {fileID: 12005}
+  m_Layer: 0
   m_Name: Aren
   m_TagString: Player
   m_Icon: {fileID: 0}
