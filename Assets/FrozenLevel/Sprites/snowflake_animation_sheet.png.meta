@@ -1,0 +1,1685 @@
+fileFormatVersion: 2
+guid: a578e194d8204b04bb4484bbaa3ad11c
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 425
+        width: 417
+        height: 439
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fdfc66abde9d5b047abebdac8690614d
+      internalID: 1927381861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 818
+        width: 36
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88f601ec0e1ea85449ad36deba30eb11
+      internalID: -1533097113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 270
+        width: 493
+        height: 600
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ef9cc802a58bac4f9f46b57ec7e17ae
+      internalID: 2006435234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 863
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbbb8436dfa9d3341a0487bbcf93e1da
+      internalID: -1219707753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 421
+        width: 455
+        height: 451
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 897e7aad3153ea2489f92ade7adc7a47
+      internalID: 747561836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 820
+        width: 55
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a9e315032e570d4281b8680a9794889
+      internalID: -1803227909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 1354
+        y: 423
+        width: 402
+        height: 455
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4583fbfa25a77744883664153808b87
+      internalID: -992250540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 1624
+        y: 849
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e12afd05877602a43b9a08a7629be832
+      internalID: -553804297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1670
+        y: 857
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0b0928aa07925f4f989e7ca986149b9
+      internalID: -1828929026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1688
+        y: 853
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba8ae623f17dbca4289ebf405b7e0dc8
+      internalID: 1282970623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 841
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb6302555b6b3cd4781ffb8507755a36
+      internalID: 1428809024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 808
+        width: 30
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a283ab6e81dc000448d1ff56c8926502
+      internalID: 819699570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 810
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47eb197c2cdcff94eb494bffa7344fd4
+      internalID: 2103827818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 746
+        width: 22
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7e17f0e5ce87d746b7967ba0a4494ba
+      internalID: -161354851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 772
+        width: 5
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80f6e087459ab50418ad29302d43b8a7
+      internalID: 2063246203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 755
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04e355231b114ac4dafca3cdd00cc179
+      internalID: 1028543197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_16
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 753
+        width: 4
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb3a208b60e3eb04382e7a1d084d40d6
+      internalID: -738971321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_17
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 705
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bee862731f861274b8be8da90f5c203b
+      internalID: -884423847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_18
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 669
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca41a62cbdae1d14b9e1c058bcb6f0c0
+      internalID: 484020587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_19
+      rect:
+        serializedVersion: 2
+        x: 1317
+        y: 631
+        width: 4
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05e1231590bb5ea47b146ace87c41cc1
+      internalID: -1933754702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_20
+      rect:
+        serializedVersion: 2
+        x: 1321
+        y: 631
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a9ae12ac272d344db1e06495df3893a
+      internalID: -1818024174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_21
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 615
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f18c3cf40e36c7b44977ca4be621065e
+      internalID: -997722743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_22
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 585
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fb424e69a5d0d84e82df108d85874f7
+      internalID: 744044531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_23
+      rect:
+        serializedVersion: 2
+        x: 1348
+        y: 575
+        width: 5
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee1befb02965d9e4c9b029c70f16dc33
+      internalID: -2069610248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_24
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 553
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 683a491fe3417d0448ec4d2df19ae39b
+      internalID: 1706917435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_25
+      rect:
+        serializedVersion: 2
+        x: 1299
+        y: 502
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 282c2ca3cbd0f2b4eb1eca4d37375164
+      internalID: -1778562461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_26
+      rect:
+        serializedVersion: 2
+        x: 1313
+        y: 522
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c31449c4c1202f147ac76d4324bda6bd
+      internalID: -1707819063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_27
+      rect:
+        serializedVersion: 2
+        x: 1331
+        y: 526
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b97137aef75dc454d9f33885188592ae
+      internalID: 2053754392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_28
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 496
+        width: 5
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c83005e43fc1b3047a27abe4bad49aa7
+      internalID: 531763103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_29
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 500
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0f4e3ce5b0709f4c834e9e805f91dbd
+      internalID: -2093232181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_30
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 484
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c70e26b1ac5c3a45af3f42b6e6ffd83
+      internalID: 312388214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_31
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 484
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2192f5cda7ee7ac45bab32d291415517
+      internalID: -20684232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_32
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 490
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15dfe3a63c3efdb4c84c55110f4a9019
+      internalID: -1324194766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_33
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 482
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d28d8325caf37da49852114d18b19dfe
+      internalID: 843525769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_34
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 468
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f23984935028627429ee15b1018488fa
+      internalID: 1822497820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_35
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 425
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 814354229ff78df46b7c3d431beaaa46
+      internalID: 1801254286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_36
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 468
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccd5a26ac34a82148a57a6da0f0f90aa
+      internalID: 1894552408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_37
+      rect:
+        serializedVersion: 2
+        x: 1741
+        y: 458
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 468f7e77a1f61274093524c62bc7b2c4
+      internalID: 1825101916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_38
+      rect:
+        serializedVersion: 2
+        x: 1257
+        y: 433
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a33790074574c949a8c83753b7ca725
+      internalID: -1862722308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_39
+      rect:
+        serializedVersion: 2
+        x: 1362
+        y: 454
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e93d0d93ed3164429843ce0c4f2a74c
+      internalID: -1523251499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_40
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 435
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 401c98dada21fe54d8db1fb1e7f18ef0
+      internalID: -818344362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_41
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 435
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 342d527d2d6336a4fb4aa9de9a20753e
+      internalID: -854412385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_42
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 437
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da437c1c75d3e584d9da6ece9c8add58
+      internalID: -519376106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_43
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 443
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a6a22a7e2a398e42898447aa255330c
+      internalID: 1993347312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_44
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 443
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0659577701d2b474d8abab2e0565a5f2
+      internalID: -2106030775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_45
+      rect:
+        serializedVersion: 2
+        x: 1473
+        y: 420
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8133717616b2382478378223ea7a7ed1
+      internalID: 1941827636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_46
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 431
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db7e6c72ac67f674e9073bcb7bf523f6
+      internalID: 1612564642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_47
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 422
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eeff7451591fee142aee8dba2abbd4c9
+      internalID: 1913086947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_48
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 421
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e733412d9234f1d43a51d7b70b710455
+      internalID: -529808368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_49
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 431
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67a2f090c6415be4bbc11f0ddaa7a995
+      internalID: -1617001296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_50
+      rect:
+        serializedVersion: 2
+        x: 1668
+        y: 425
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5ba6a3b467dd994ab37ad7e9d8fc196
+      internalID: -1642986754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_51
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 423
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82d30d63e687a6940b83772059ca4f80
+      internalID: 486864531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_52
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 419
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c47ae962799a6264fa98f19828de70e5
+      internalID: 871163618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_53
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 15
+        width: 417
+        height: 405
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a7f9466580ea624cbd227332df5a106
+      internalID: 1127473020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_54
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 407
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b25868e4d81b8d549b2c72320974c932
+      internalID: -537782473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_55
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 0
+        width: 432
+        height: 422
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eeccb32fc154c03489fdeb68e872f949
+      internalID: 1880430556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_56
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 0
+        width: 415
+        height: 422
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06951bd503f33dd408831ebfbc673443
+      internalID: 839743003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_57
+      rect:
+        serializedVersion: 2
+        x: 1348
+        y: 0
+        width: 402
+        height: 419
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14f0d0c81c426a44b80aa3a836945945
+      internalID: -1690230328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_58
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 316
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34ffbfda7a8ce5c4381c897bec412b54
+      internalID: 318791337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_59
+      rect:
+        serializedVersion: 2
+        x: 1297
+        y: 318
+        width: 32
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a50ed90922665124b84df74c0a63044c
+      internalID: -371920609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_60
+      rect:
+        serializedVersion: 2
+        x: 1329
+        y: 306
+        width: 34
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c006d83245d3e1348b5f9415ab5f101c
+      internalID: -620966166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_61
+      rect:
+        serializedVersion: 2
+        x: 1331
+        y: 193
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e99254c23b8fd35458660599391f1231
+      internalID: -952634057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_62
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 167
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f9cb14482e1a4d4298701ee928874f3
+      internalID: 1632221907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_63
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 95
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18fd88ece5954e44f81c47eea8cb43b5
+      internalID: -1968764590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_64
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 40
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fc4dce5992ab8448a0b3a1c4f2e8454
+      internalID: 1290716821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_65
+      rect:
+        serializedVersion: 2
+        x: 1321
+        y: 87
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7338ea1d665d28b46bf7ee7b7c42635b
+      internalID: -1472790220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_66
+      rect:
+        serializedVersion: 2
+        x: 1325
+        y: 60
+        width: 16
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fbf9fd1f5bbfdc4bb9920fd78c54cfc
+      internalID: -11241613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_67
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 30
+        width: 67
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87891a36d0f2e9b4eaea16a9fc4cce36
+      internalID: 535668860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_68
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 60
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38b284429d92f074c9f338ff336c68bc
+      internalID: 2001761793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_69
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 44
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8285d419c4447a344b116e734b44f6d6
+      internalID: -209967244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowflake_animation_sheet_70
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 37
+        width: 30
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3d8717b9df50df4d85965b37f32e89c
+      internalID: -686886572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      snowflake_animation_sheet_14: 2063246203
+      snowflake_animation_sheet_20: -1818024174
+      snowflake_animation_sheet_11: 819699570
+      snowflake_animation_sheet_3: -1219707753
+      snowflake_animation_sheet_48: -529808368
+      snowflake_animation_sheet_17: -884423847
+      snowflake_animation_sheet_41: -854412385
+      snowflake_animation_sheet_19: -1933754702
+      snowflake_animation_sheet_16: -738971321
+      snowflake_animation_sheet_2: 2006435234
+      snowflake_animation_sheet_30: 312388214
+      snowflake_animation_sheet_28: 531763103
+      snowflake_animation_sheet_33: 843525769
+      snowflake_animation_sheet_1: -1533097113
+      snowflake_animation_sheet_61: -952634057
+      snowflake_animation_sheet_36: 1894552408
+      snowflake_animation_sheet_53: 1127473020
+      snowflake_animation_sheet_47: 1913086947
+      snowflake_animation_sheet_40: -818344362
+      snowflake_animation_sheet_50: -1642986754
+      snowflake_animation_sheet_5: -1803227909
+      snowflake_animation_sheet_68: 2001761793
+      snowflake_animation_sheet_21: -997722743
+      snowflake_animation_sheet_23: -2069610248
+      snowflake_animation_sheet_24: 1706917435
+      snowflake_animation_sheet_34: 1822497820
+      snowflake_animation_sheet_25: -1778562461
+      snowflake_animation_sheet_15: 1028543197
+      snowflake_animation_sheet_27: 2053754392
+      snowflake_animation_sheet_22: 744044531
+      snowflake_animation_sheet_31: -20684232
+      snowflake_animation_sheet_38: -1862722308
+      snowflake_animation_sheet_44: -2106030775
+      snowflake_animation_sheet_10: 1428809024
+      snowflake_animation_sheet_54: -537782473
+      snowflake_animation_sheet_43: 1993347312
+      snowflake_animation_sheet_46: 1612564642
+      snowflake_animation_sheet_65: -1472790220
+      snowflake_animation_sheet_56: 839743003
+      snowflake_animation_sheet_66: -11241613
+      snowflake_animation_sheet_7: -553804297
+      snowflake_animation_sheet_70: -686886572
+      snowflake_animation_sheet_62: 1632221907
+      snowflake_animation_sheet_29: -2093232181
+      snowflake_animation_sheet_8: -1828929026
+      snowflake_animation_sheet_13: -161354851
+      snowflake_animation_sheet_45: 1941827636
+      snowflake_animation_sheet_60: -620966166
+      snowflake_animation_sheet_4: 747561836
+      snowflake_animation_sheet_18: 484020587
+      snowflake_animation_sheet_39: -1523251499
+      snowflake_animation_sheet_58: 318791337
+      snowflake_animation_sheet_12: 2103827818
+      snowflake_animation_sheet_67: 535668860
+      snowflake_animation_sheet_6: -992250540
+      snowflake_animation_sheet_42: -519376106
+      snowflake_animation_sheet_63: -1968764590
+      snowflake_animation_sheet_37: 1825101916
+      snowflake_animation_sheet_51: 486864531
+      snowflake_animation_sheet_69: -209967244
+      snowflake_animation_sheet_49: -1617001296
+      snowflake_animation_sheet_64: 1290716821
+      snowflake_animation_sheet_9: 1282970623
+      snowflake_animation_sheet_26: -1707819063
+      snowflake_animation_sheet_55: 1880430556
+      snowflake_animation_sheet_57: -1690230328
+      snowflake_animation_sheet_59: -371920609
+      snowflake_animation_sheet_0: 1927381861
+      snowflake_animation_sheet_32: -1324194766
+      snowflake_animation_sheet_52: 871163618
+      snowflake_animation_sheet_35: 1801254286
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

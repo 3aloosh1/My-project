@@ -1,0 +1,2059 @@
+fileFormatVersion: 2
+guid: 688465a36b228d14fbfab061323dbb85
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 809
+        width: 44
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 861ac216b811dae48ad83e52389e99e1
+      internalID: 1132082304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 448
+        width: 386
+        height: 415
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfbcb0331f59d4f43bc6458349041a8b
+      internalID: -267136747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 419
+        width: 415
+        height: 451
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7ae4a3ee2fc6d54789e56b8478adabc
+      internalID: 2046389096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 807
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0c1f70db9782104ba39fa2a70401da8
+      internalID: 1685077431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 760
+        width: 27
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a175882d8bea6c499a0d37e470a6598
+      internalID: 854192079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 314
+        width: 452
+        height: 554
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb5f3cfd95625ac4a9df6e2d59333573
+      internalID: -892666790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 1331
+        y: 395
+        width: 419
+        height: 471
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 582be8c9881e06544bdf4117d888d2ae
+      internalID: 43312640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 1384
+        y: 802
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdcb96d4dabe66e488459635f37a9ddf
+      internalID: -2082979035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1696
+        y: 796
+        width: 54
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24e64efd9e11fff47a1e8686b5b5cb4d
+      internalID: -576035285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 752
+        width: 65
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8224e476d1cc9ba4684501d2c03797eb
+      internalID: 395894951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 790
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afb1b5cb808c117459e8f5d39b296bb8
+      internalID: 70897794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 790
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 421bdd5c7b7260c4cb587fed65ea086c
+      internalID: 9585193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 730
+        width: 34
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 233ac81d79951d447bef01ff57c4301a
+      internalID: -915788925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 726
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64d80c4648d67c44798af3af1073dd00
+      internalID: 155178128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 735
+        width: 5
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fb6e3394be1e6041b4e17f873b29742
+      internalID: -600038589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 716
+        width: 33
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55872d0f2fe32584da3b9faea9c766dc
+      internalID: 1920778872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_16
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 718
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62efac414709e2d4c8d84d96f2fb7ddd
+      internalID: -1157367831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_17
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 716
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90470acf3e1cffb4b95778039710427e
+      internalID: -1429206984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_18
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 661
+        width: 26
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 704ddd50e189ab34a9381e724395c945
+      internalID: -960848661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_19
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 663
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aff1c9c5658be014f9c69b97a9d32259
+      internalID: -360477291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_20
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 658
+        width: 6
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 023dbff90ae65d14eac65bb587f726a3
+      internalID: 1187297454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_21
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 647
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a24c9a81574b8c34f9f21253c98e2166
+      internalID: 19322744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_22
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 544
+        width: 35
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a733425e80f4a8947b639ffa5461405a
+      internalID: 984397636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_23
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 599
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b3139d29ccbaad4ba29b0196e1ef5cc
+      internalID: 1296423117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_24
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 564
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 974124f88943a1148878cc95254a2399
+      internalID: 2067585039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_25
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 563
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4867c7a8543bdf84fa06fbe65f6b1bcf
+      internalID: 1268316959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_26
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 570
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55b0e2d5f60b10c48a520dab1a15197f
+      internalID: -1587951849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_27
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 566
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1075130d4d38ca946b925fbea8e4c05f
+      internalID: -806123747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_28
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 530
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0397633fa7aa6754cbdac2cba7b0f62d
+      internalID: -170888612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_29
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 530
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e6d2c5150691f24a8fdd8cc84edff24
+      internalID: 1056014061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_30
+      rect:
+        serializedVersion: 2
+        x: 1315
+        y: 534
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9feff340474ec6444880f520f40cb6d3
+      internalID: 2112275338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_31
+      rect:
+        serializedVersion: 2
+        x: 1733
+        y: 534
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85008c35229e8dc4e89050724a5acb43
+      internalID: 1231048136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_32
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 458
+        width: 58
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f940106127ed0e446bcc76268c47590c
+      internalID: 1417567703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_33
+      rect:
+        serializedVersion: 2
+        x: 1686
+        y: 476
+        width: 24
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1f822e851bc1414d8d0ab9be93d3cea
+      internalID: -597402624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_34
+      rect:
+        serializedVersion: 2
+        x: 1700
+        y: 502
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce9540bcd14f48749a84026ac21baaa8
+      internalID: 81973848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_35
+      rect:
+        serializedVersion: 2
+        x: 1628
+        y: 482
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c22f32933e7ea841821f1ed0939f94c
+      internalID: -1539702078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_36
+      rect:
+        serializedVersion: 2
+        x: 1636
+        y: 480
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a8212b0d12e3ec4293e764e7e10ebb4
+      internalID: -1901655450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_37
+      rect:
+        serializedVersion: 2
+        x: 1708
+        y: 490
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f90896692be39f14081aca1b5e5602aa
+      internalID: -898999380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_38
+      rect:
+        serializedVersion: 2
+        x: 1475
+        y: 476
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f21feff44738a7b459b63adef6a42acc
+      internalID: -2015160375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_39
+      rect:
+        serializedVersion: 2
+        x: 1706
+        y: 473
+        width: 26
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25d3d7c505517eb489ac46c0a77732c2
+      internalID: 625947864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_40
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 460
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cec1faaf399e98542a01bbac4dcbc639
+      internalID: 748804313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_41
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 448
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3cbb5328be084394da198ced1e808e3b
+      internalID: 916431260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_42
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 443
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de22a7eba134247418ffdfd06789364f
+      internalID: 1735438472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_43
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 407
+        width: 40
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55809c556223a014ead134bd6f7a86f1
+      internalID: 625566487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_44
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 435
+        width: 5
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3f269866eae99f42951ca6434fa37b9
+      internalID: 1880235997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_45
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 428
+        width: 4
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 269c1b1b66209114b9731121779ebfe6
+      internalID: 1173135868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_46
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 433
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98ba30a9a184d3244b3dd2f0f916077d
+      internalID: -1859677260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_47
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 20
+        width: 362
+        height: 415
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0434df8d22d46bc40965aab78aff184b
+      internalID: 885360586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_48
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 421
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b25e9e73465dd442bfc91b95ac732a7
+      internalID: -1440762882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_49
+      rect:
+        serializedVersion: 2
+        x: 1396
+        y: 24
+        width: 346
+        height: 400
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a5184b9639903747bae609c0ba8598e
+      internalID: 1677017305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_50
+      rect:
+        serializedVersion: 2
+        x: 1442
+        y: 405
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1705f8fe17960b541a019f5a5371147c
+      internalID: -1129857044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_51
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 22
+        width: 354
+        height: 398
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b64348e9c73f0f2488f5b79d55c37d5c
+      internalID: 204634790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_52
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 353
+        width: 41
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f251babb919f2b94b99cb142679680e1
+      internalID: 916343011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_53
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 16
+        width: 501
+        height: 389
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68e8e6ef6ed7a3e43bff6438c174fcc2
+      internalID: -1898745373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_54
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 374
+        width: 39
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 072b950cce1824946889fbe163737c61
+      internalID: 878850580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_55
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 276
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b333540f4b8eada47a6b552444417bdf
+      internalID: 2091583244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_56
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 308
+        width: 30
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 564734e99e988354b8b51b9986e2c372
+      internalID: 38389551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_57
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 308
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad8ab1c7fdf7a454daebcad97c83a970
+      internalID: 271430067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_58
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 318
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 859c930102209c948be6acf3ad3894ef
+      internalID: 524908826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_59
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 292
+        width: 29
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb06ddd226844394bbf6857de6835e8a
+      internalID: -721091347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_60
+      rect:
+        serializedVersion: 2
+        x: 1354
+        y: 278
+        width: 35
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6216cdd3f70fce84592e80bb004db242
+      internalID: 616222888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_61
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 261
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3131b9beba00a0e448b7c696c5f3102d
+      internalID: 2128937428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_62
+      rect:
+        serializedVersion: 2
+        x: 1352
+        y: 167
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cdd64ac0256729d47a5f5f4e123c0cd9
+      internalID: 1696895596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_63
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 127
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31756cb5ee044144e95e0f578bdd35c3
+      internalID: -301212121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_64
+      rect:
+        serializedVersion: 2
+        x: 1352
+        y: 129
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c27f39d4fc27da6458750a66668abe5b
+      internalID: -114580148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_65
+      rect:
+        serializedVersion: 2
+        x: 1364
+        y: 133
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af68e321684266d4f9b8adc5096e395b
+      internalID: 1703476207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_66
+      rect:
+        serializedVersion: 2
+        x: 1378
+        y: 143
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51749a9b39a455e49af1676e003b8764
+      internalID: 313252759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_67
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 115
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c97bccc560e051c4b8377a8089542c92
+      internalID: 1815230541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_68
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 119
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da186756e0202234eac9e96c703bc47f
+      internalID: 148539062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_69
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 113
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5cb5a5e14b5f9b24697013a192bda05c
+      internalID: -1925218862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_70
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 117
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c393c9951c8a05409aa27b6036d077c
+      internalID: 849555837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_71
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 99
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa4e0b2847d36e743bbd866e6a260a85
+      internalID: -1104232017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_72
+      rect:
+        serializedVersion: 2
+        x: 1346
+        y: 28
+        width: 57
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29ec6070eee20b74cba25a0899a3f564
+      internalID: 1261197041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_73
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 60
+        width: 55
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0537f085b019ec242871348aba1db471
+      internalID: -383793774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_74
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 50
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 984a47d3a44ae6c41988911274da597f
+      internalID: -783382275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_75
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 60
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adff41d8350aa9f49993199b8ddb4fb1
+      internalID: -1939393636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_76
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 55
+        width: 17
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d77765a993f6ef4ba0da979ee4cd7dc
+      internalID: 1580752125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_77
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 81
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ee237f5c960cff4aaeada895753d51c
+      internalID: -976547994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_78
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 73
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13a0fa7aa851bb244bf9d12deb2d947a
+      internalID: -1723361779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_79
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 50
+        width: 30
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 476e94afc3817324c8d36cb2db54aec0
+      internalID: -213029799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_80
+      rect:
+        serializedVersion: 2
+        x: 1259
+        y: 83
+        width: 5
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a2abe25e23a3fb4f8ab9782fd622466
+      internalID: -218150161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_81
+      rect:
+        serializedVersion: 2
+        x: 1265
+        y: 83
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4a4dea7e424e0f49b9e34e40f76b321
+      internalID: 1071640349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_82
+      rect:
+        serializedVersion: 2
+        x: 1281
+        y: 76
+        width: 5
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8c3b9091ccba2e4b901a32cea74aa78
+      internalID: -475661405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_83
+      rect:
+        serializedVersion: 2
+        x: 1362
+        y: 72
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2540889b336c49b4b84018cfdffa1eab
+      internalID: -1426866165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_84
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 56
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d8b46b90ce2f2d4f9394c50341b93c9
+      internalID: -1820155731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_85
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 50
+        width: 5
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 862d19cb7e0de914988402239cadce3f
+      internalID: 867336747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_86
+      rect:
+        serializedVersion: 2
+        x: 1714
+        y: 38
+        width: 10
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41e215939a611384a9710ba22f695984
+      internalID: -747016763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ice_sprite_character_sheet_87
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 48
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b309f7335437584a819726c45eb3909
+      internalID: 440951923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      ice_sprite_character_sheet_27: -806123747
+      ice_sprite_character_sheet_8: -576035285
+      ice_sprite_character_sheet_87: 440951923
+      ice_sprite_character_sheet_4: 854192079
+      ice_sprite_character_sheet_69: -1925218862
+      ice_sprite_character_sheet_19: -360477291
+      ice_sprite_character_sheet_65: 1703476207
+      ice_sprite_character_sheet_25: 1268316959
+      ice_sprite_character_sheet_43: 625566487
+      ice_sprite_character_sheet_55: 2091583244
+      ice_sprite_character_sheet_30: 2112275338
+      ice_sprite_character_sheet_76: 1580752125
+      ice_sprite_character_sheet_60: 616222888
+      ice_sprite_character_sheet_33: -597402624
+      ice_sprite_character_sheet_45: 1173135868
+      ice_sprite_character_sheet_86: -747016763
+      ice_sprite_character_sheet_83: -1426866165
+      ice_sprite_character_sheet_81: 1071640349
+      ice_sprite_character_sheet_49: 1677017305
+      ice_sprite_character_sheet_40: 748804313
+      ice_sprite_character_sheet_2: 2046389096
+      ice_sprite_character_sheet_22: 984397636
+      ice_sprite_character_sheet_29: 1056014061
+      ice_sprite_character_sheet_18: -960848661
+      ice_sprite_character_sheet_38: -2015160375
+      ice_sprite_character_sheet_74: -783382275
+      ice_sprite_character_sheet_15: 1920778872
+      ice_sprite_character_sheet_66: 313252759
+      ice_sprite_character_sheet_28: -170888612
+      ice_sprite_character_sheet_37: -898999380
+      ice_sprite_character_sheet_46: -1859677260
+      ice_sprite_character_sheet_73: -383793774
+      ice_sprite_character_sheet_34: 81973848
+      ice_sprite_character_sheet_47: 885360586
+      ice_sprite_character_sheet_9: 395894951
+      ice_sprite_character_sheet_79: -213029799
+      ice_sprite_character_sheet_52: 916343011
+      ice_sprite_character_sheet_59: -721091347
+      ice_sprite_character_sheet_26: -1587951849
+      ice_sprite_character_sheet_41: 916431260
+      ice_sprite_character_sheet_63: -301212121
+      ice_sprite_character_sheet_0: 1132082304
+      ice_sprite_character_sheet_39: 625947864
+      ice_sprite_character_sheet_67: 1815230541
+      ice_sprite_character_sheet_21: 19322744
+      ice_sprite_character_sheet_64: -114580148
+      ice_sprite_character_sheet_61: 2128937428
+      ice_sprite_character_sheet_51: 204634790
+      ice_sprite_character_sheet_57: 271430067
+      ice_sprite_character_sheet_10: 70897794
+      ice_sprite_character_sheet_80: -218150161
+      ice_sprite_character_sheet_75: -1939393636
+      ice_sprite_character_sheet_50: -1129857044
+      ice_sprite_character_sheet_1: -267136747
+      ice_sprite_character_sheet_48: -1440762882
+      ice_sprite_character_sheet_23: 1296423117
+      ice_sprite_character_sheet_62: 1696895596
+      ice_sprite_character_sheet_56: 38389551
+      ice_sprite_character_sheet_20: 1187297454
+      ice_sprite_character_sheet_6: 43312640
+      ice_sprite_character_sheet_44: 1880235997
+      ice_sprite_character_sheet_54: 878850580
+      ice_sprite_character_sheet_7: -2082979035
+      ice_sprite_character_sheet_32: 1417567703
+      ice_sprite_character_sheet_11: 9585193
+      ice_sprite_character_sheet_14: -600038589
+      ice_sprite_character_sheet_16: -1157367831
+      ice_sprite_character_sheet_84: -1820155731
+      ice_sprite_character_sheet_71: -1104232017
+      ice_sprite_character_sheet_82: -475661405
+      ice_sprite_character_sheet_68: 148539062
+      ice_sprite_character_sheet_31: 1231048136
+      ice_sprite_character_sheet_77: -976547994
+      ice_sprite_character_sheet_17: -1429206984
+      ice_sprite_character_sheet_78: -1723361779
+      ice_sprite_character_sheet_5: -892666790
+      ice_sprite_character_sheet_58: 524908826
+      ice_sprite_character_sheet_42: 1735438472
+      ice_sprite_character_sheet_70: 849555837
+      ice_sprite_character_sheet_3: 1685077431
+      ice_sprite_character_sheet_24: 2067585039
+      ice_sprite_character_sheet_35: -1539702078
+      ice_sprite_character_sheet_13: 155178128
+      ice_sprite_character_sheet_53: -1898745373
+      ice_sprite_character_sheet_36: -1901655450
+      ice_sprite_character_sheet_72: 1261197041
+      ice_sprite_character_sheet_85: 867336747
+      ice_sprite_character_sheet_12: -915788925
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

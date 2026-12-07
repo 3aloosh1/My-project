@@ -11,4 +11,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Bloomfall/DrownedGarden/Scenes/DrownedGarden.unity
     guid: 6376655d32207122cd48bf08b70306df
+  - enabled: 1
+    path: Assets/FrozenSanctuary.unity
+    guid: 9d102dd0eb5f0ea4dabf20b43de580d9
   m_configObjects: {}
