@@ -20,6 +20,13 @@ public class FrozenSanctuaryManager : MonoBehaviour
     public int snowflakeScoreValue = 10;
     public int flowerScoreValue = 100;
 
+    [Header("Audio")]
+    public AudioClip[] snowflakeSounds;
+    public AudioClip flowerSound;
+    public AudioClip seedSound;
+    public AudioClip checkpointSound;
+    public AudioClip hurtSound;
+
     public int snowflakeCount { get; private set; }
     public int iceFlowerCount { get; private set; }
     public int score { get; private set; }
@@ -114,6 +121,7 @@ public class FrozenSanctuaryManager : MonoBehaviour
         }
 
         playerHealth -= damage;
+        AudioManager.Instance?.PlayMusicSFX(hurtSound);
         damageProtectionUntil = Time.time + 0.85f;
     }
 
@@ -121,6 +129,7 @@ public class FrozenSanctuaryManager : MonoBehaviour
     {
         if (RunEnded || Time.time < spikeProtectionUntil) return;
         playerLives--;
+        AudioManager.Instance?.PlayMusicSFX(hurtSound);
         if (playerLives == 0)
         {
             playerHealth = 0;
@@ -143,12 +152,14 @@ public class FrozenSanctuaryManager : MonoBehaviour
     {
         snowflakeCount++;
         score += snowflakeScoreValue;
+        AudioManager.Instance?.PlayRandomSFX(snowflakeSounds);
     }
 
     public void CollectIceFlower(string flowerName = "Frost Flower", Sprite icon = null)
     {
         iceFlowerCount++;
         score += flowerScoreValue;
+        AudioManager.Instance?.PlayMusicSFX(flowerSound);
         hud.ShowFlower(flowerName, icon);
     }
 
@@ -157,12 +168,14 @@ public class FrozenSanctuaryManager : MonoBehaviour
         if (RunEnded || (currentCheckpoint != null && point.position.x <= currentCheckpoint.position.x)) return;
         currentCheckpoint = point;
         respawnPosition = point.position;
+        AudioManager.Instance?.PlayMusicSFX(checkpointSound);
     }
 
     public bool CollectSeed()
     {
         if (RunEnded || !guardianRestored) return false;
         seedCollected = true;
+        AudioManager.Instance?.PlayMusicSFX(seedSound);
         playerBody.velocity = Vector2.zero;
         FrozenSanctuaryGameplay player = aren.GetComponent<FrozenSanctuaryGameplay>();
         player.ResetAfterRespawn();

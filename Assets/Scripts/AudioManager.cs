@@ -1,56 +1,78 @@
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class AudioManager : MonoBehaviour
 {
-    
     public static AudioManager Instance;
 
-    public AudioSource musicSource; 
-    public AudioSource sfxSource;   
-
+    public AudioSource musicSource;
+    public AudioSource sfxSource;
     public AudioClip overworldMusic;
-    public AudioClip caveMusic;      
+    public AudioClip caveMusic;
+    public AudioClip[] variousSFX;
+    public bool musicOnlyInStartingScene;
 
-    public AudioClip[] variousSFX; 
+    private string startingScene;
+
     void Awake()
-{
-    
-    if (Instance == null)
     {
+        if (Instance != null && Instance != this)
+        {
+            if (musicSource != null) musicSource.Stop();
+            Destroy(gameObject);
+            return;
+        }
+
         Instance = this;
+        startingScene = gameObject.scene.path;
+        if (musicOnlyInStartingScene)
+            SceneManager.activeSceneChanged += OnSceneChanged;
         DontDestroyOnLoad(gameObject);
     }
-    else Destroy(gameObject);
-}
-   public void PlayMusicSFX(AudioClip clip) {
-    sfxSource.clip = clip;
-    sfxSource.Play();
-}
 
-
-public void PlayRandomSFX(params AudioClip[] clips) {
-    variousSFX = clips;
-
-    
-    int index = Random.Range(0, variousSFX.Length);
-    sfxSource.PlayOneShot(variousSFX[index]);
-}
-public void PlayMusic(AudioClip clip) {
-    musicSource.clip = clip;
-    musicSource.Play();
-}
     void Start()
     {
-        musicSource.clip = overworldMusic;
+        if (Instance == this)
+            PlayMusic(overworldMusic);
+    }
 
+    public void PlayMusicSFX(AudioClip clip)
+    {
+        if (sfxSource != null && clip != null)
+            sfxSource.PlayOneShot(clip);
+    }
+
+    public void PlayRandomSFX(params AudioClip[] clips)
+    {
+        if (clips == null || clips.Length == 0) return;
+        PlayMusicSFX(clips[Random.Range(0, clips.Length)]);
+    }
+
+    public void PlayMusic(AudioClip clip)
+    {
+        if (musicSource == null || clip == null) return;
+        if (musicSource.clip == clip && musicSource.isPlaying) return;
+        musicSource.clip = clip;
         musicSource.Play();
     }
 
-    // Update is called once per frame
-    void Update()
+    void OnSceneChanged(Scene previous, Scene current)
     {
-        
+        if (current.path == startingScene)
+        {
+            PlayMusic(overworldMusic);
+        }
+        else
+        {
+            if (musicSource != null) musicSource.Stop();
+            if (sfxSource != null) sfxSource.Stop();
+        }
+    }
+
+    void OnDestroy()
+    {
+        if (Instance != this) return;
+        SceneManager.activeSceneChanged -= OnSceneChanged;
+        Instance = null;
     }
 }
