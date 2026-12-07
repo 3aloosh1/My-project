@@ -9,6 +9,7 @@ public class PlayerStats : MonoBehaviour
 public int health = 3;
 public int lives = 3;
 public static int score = 0;
+public static bool Seed = false ;
 public TextMeshProUGUI scoreUI;
 public Image HealthBar;
 private float flickerTime = 0f;

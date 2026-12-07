@@ -5,10 +5,16 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/SampleScene.unity
     guid: 2cda990e2423bbf4892e6590ba056729
-  - enabled: 1
+  - enabled: 0
     path: Assets/Bloomfall/DrownedGarden/Scenes/DrownedGarden.unity
     guid: 6376655d32207122cd48bf08b70306df
+  - enabled: 0
+    path: Assets/Scenes/woods.unity
+    guid: 25e0c810184c0274ea21afdc63ec8210
+  - enabled: 0
+    path: Assets/Scenes/Cave.unity
+    guid: a0c2d6e7048d6c0408cb2301d465d00b
   m_configObjects: {}
