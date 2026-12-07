@@ -135,6 +135,7 @@ GameObject:
   - component: {fileID: 102}
   - component: {fileID: 1083}
   - component: {fileID: 1084}
+  - component: {fileID: 12002}
   m_Layer: 0
   m_Name: Drowned Garden
   m_TagString: Untagged
@@ -251,6 +252,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 19106126050bdd03c4029fe131e991db, type: 3}
   - {fileID: 21300000, guid: c517198ad1db3aa892e5c93ecd05c674, type: 3}
   projectilePrefab: {fileID: 9100305, guid: 4a698ba9302bf216ba2ca5d11edc9cdb, type: 3}
+  waterBallPrefab: {fileID: 9100305, guid: 6a8424854cc84251bf2ec7dd6837d48b, type: 3}
   lift: {fileID: 876}
   maceArm: {fileID: 835}
   start: {fileID: 999}
@@ -306,9 +308,11 @@ MonoBehaviour:
     flower: 1
   - art: {fileID: 1053}
     flower: 1
+  playerStats: {fileID: 12004}
   effects: {fileID: 1083}
   ambience: {fileID: 1084}
   nextScene: FrozenSanctuary
+  journeyScene: JourneyToFrozenSanctuary
   canvas: {fileID: 8000081}
 --- !u!1 &103
 GameObject:
@@ -26664,6 +26668,7 @@ GameObject:
   - component: {fileID: 1060}
   - component: {fileID: 1061}
   m_Layer: 0
+  - component: {fileID: 12005}
   m_Name: Aren
   m_TagString: Player
   m_Icon: {fileID: 0}
@@ -32132,7 +32137,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8000128}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.51, y: 0.11, z: 0}
+  m_LocalPosition: {x: 0.72, y: 0.26, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -33384,7 +33389,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: A / D Move    Space Jump    J Attack    K Switch    E Interact
+  m_text: A / D Move    Space Jump    J Sword    K Water Shot    E Interact
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -34726,3 +34731,42 @@ MonoBehaviour:
   minZoom: 4.5
   maxZoom: 7.4
   scrollSensitivity: 3
+
+--- !u!114 &12002
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 100}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f4b0acce48343d0b701e48597b1c052, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  musicSource: {fileID: 1084}
+  effectsSource: {fileID: 1083}
+--- !u!114 &12004
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1057}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c7dc7c2b2da473fadde3c8677d50fcf, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &12005
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1057}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c7dc7c2b2da473fadde3c8677d50fcf, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:

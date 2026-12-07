@@ -21,6 +21,7 @@ namespace Bloomfall.DrownedGarden
 
         private const string SavePrefix = "Bloomfall.DrownedGarden.";
         public Aren aren;
+        public PlayerStats playerStats;
         public Camera followCamera;
         public SpriteRenderer backdrop, king, valve, liftArt, exitArt, seed, mace;
         public SpriteRenderer arenaValve;
@@ -29,6 +30,7 @@ namespace Bloomfall.DrownedGarden
         public SpriteRenderer[] waters, corruption, rebloom;
         public Sprite[] pearlFrames;
         public GardenProjectile projectilePrefab;
+        public GardenProjectile waterBallPrefab;
         public Transform lift, maceArm, start, midway, arenaCheckpoint;
         public Transform[] checkpoints;
         public SpriteRenderer[] checkpointLamps;
@@ -41,6 +43,7 @@ namespace Bloomfall.DrownedGarden
         public Pickup[] pickups;
         public AudioSource effects, ambience;
         public string nextScene = "FrozenSanctuary";
+        public string journeyScene = "JourneyToFrozenSanctuary";
         public GardenCanvas canvas;
 
         private static readonly string[] SeaKingLines =
@@ -54,13 +57,14 @@ namespace Bloomfall.DrownedGarden
         private const string AudioFolder = "BloomfallDrownedAudio/";
         private readonly Dictionary<string, AudioClip> audioClips = new Dictionary<string, AudioClip>();
         private readonly Color turquoise = new Color(.49f, .94f, .96f);
-        private float safeUntil, cooldown, messageUntil, healProgress;
+        private float cooldown, messageUntil, healProgress;
         private float regionalMusicUntil, restorationMusicUntil;
-        private int health = 3, lives = 3, pearls, flowers, checkpoint, dialogue;
-        private bool trident, switchedValve, bow, restored, seedTaken, paused, finished;
+        private int pearls, flowers, checkpoint, dialogue;
+        private bool trident, switchedValve, restored, seedTaken, paused, finished;
         private string message;
         private Vector3 seedOrigin, seedScale;
 
+        public bool IsRestored => restored;
         public Vector2 PlayerPosition => aren.Position;
         public float PlayerFeet => aren.Position.y - .66f;
 
@@ -120,14 +124,17 @@ namespace Bloomfall.DrownedGarden
                 if (Input.GetKeyDown(KeyCode.E) || Input.GetKeyDown(KeyCode.Return)) canvas.NextSentence();
                 return;
             }
-            if (Input.GetKeyDown(KeyCode.K))
-            {
-                bow = !bow;
-                PlayEffect("Inventory");
-            }
             if (Input.GetKeyDown(KeyCode.E)) Interact();
             if (dialogue > 0 || finished) return;
-            if (Input.GetKeyDown(KeyCode.J) && Time.time >= cooldown) Attack();
+            if (Time.time >= cooldown)
+            {
+                if (Input.GetKeyDown(KeyCode.K))
+                {
+                    cooldown = Time.time + .43f;
+                    ShootWater();
+                }
+                else if (Input.GetKeyDown(KeyCode.J)) Attack();
+            }
             if (PlayerFeet < -2.35f)
             {
                 Hurt(true);
@@ -135,7 +142,6 @@ namespace Bloomfall.DrownedGarden
             }
             foreach (Collider2D hazard in hazards)
                 if (hazard.OverlapPoint(aren.Position - new Vector2(0, .38f))) Hurt();
-            if (!restored && Vector2.Distance(aren.Position, mace.transform.position) < .75f) Hurt();
             foreach (ReefCrab crab in crabs)
             {
                 if (crab.Step(aren.Position)) Hurt();
@@ -157,7 +163,7 @@ namespace Bloomfall.DrownedGarden
         private void LateUpdate()
         {
             canvas.RefreshMenus(paused, finished, pearls, flowers, finished && HasNextScene);
-            canvas.RefreshHud(!finished && !paused, pearls, health, lives, bow, Objective(),
+            canvas.RefreshHud(!finished && !paused, pearls, flowers, playerStats.Health, playerStats.Lives, Objective(),
                 Witch && Witch.Active, Witch ? (float)Witch.Health / Witch.maxHealth : 0);
             bool showGuidance = dialogue == 0 && !finished && !paused;
             Vector3 screen = followCamera.WorldToScreenPoint((Vector3)aren.Position + Vector3.up * 1.55f);
@@ -191,7 +197,7 @@ namespace Bloomfall.DrownedGarden
                 lift.position = Vector3.MoveTowards(lift.position, target, Time.deltaTime * 1.7f);
             }
             maceArm.localRotation = Quaternion.Euler(0, 0, restored ? 0 : Mathf.Sin(t * 1.8f) * 58);
-            aren.art.color = Time.time < safeUntil && (int)(t * 16) % 2 == 0
+            aren.art.color = !playerStats.CanTakeDamage && (int)(t * 16) % 2 == 0
                 ? new Color(1, .64f, .70f, .42f) : Color.white;
             healProgress = Mathf.MoveTowards(healProgress, restored ? 1 : 0, Time.deltaTime * .5f);
             backdrop.color = Color.Lerp(new Color(.62f, .64f, .82f), new Color(.91f, 1f, 1f), healProgress);
@@ -312,7 +318,7 @@ namespace Bloomfall.DrownedGarden
                     if (pickup.flower)
                     {
                         flowers++;
-                        health = Mathf.Min(3, health + 1);
+                        playerStats.Heal();
                     }
                     else pearls++;
                     PlayEffect(pickup.flower ? "Flower_Collect" : "Pearl_Collect");
@@ -342,14 +348,9 @@ namespace Bloomfall.DrownedGarden
 
         private void Attack()
         {
-            cooldown = Time.time + (bow ? .43f : .35f);
+            cooldown = Time.time + .35f;
             aren.Strike();
-            PlayEffect(bow ? "Bow_Release" : "Sword_Swing");
-            if (bow)
-            {
-                Launch(aren.shootingPoint.position, new Vector2(aren.Facing * 14, 0), true);
-                return;
-            }
+            PlayEffect("Sword_Swing");
             HitWithSword(aren.Position, 2.08f, aren.Facing);
         }
 
@@ -372,18 +373,16 @@ namespace Bloomfall.DrownedGarden
             CheckGuardianDefeated();
         }
 
-        public bool HitWithArrow(Collider2D target)
+        public bool HitWithWaterShot(Collider2D target)
         {
             if (target.TryGetComponent(out ReefCrab crab) && !crab.Peaceful)
             {
                 crab.Hit();
-                PlayEffect("Bow_Impact");
                 return true;
             }
             if (target.TryGetComponent(out SeaWitch guardian) && guardian.Active)
             {
                 guardian.Hit();
-                PlayEffect("Bow_Impact");
                 CheckGuardianDefeated();
                 return true;
             }
@@ -397,12 +396,21 @@ namespace Bloomfall.DrownedGarden
             Say("The Sea Witch yields. Approach and press E to restore her.", 4);
         }
 
-        public void Launch(Vector2 origin, Vector2 velocity, bool arrow)
+        private void ShootWater()
+        {
+            Transform point = aren.shootingPoint;
+            var shot = Instantiate(waterBallPrefab, point.position, point.rotation);
+            Physics2D.IgnoreCollision(shot.GetComponent<Collider2D>(), aren.GetComponent<Collider2D>());
+            shots.Add(shot);
+            shot.Launch(this, Vector2.right * (aren.Facing * 10f), ProjectileKind.Water);
+        }
+
+        public void Launch(Vector2 origin, Vector2 velocity)
         {
             var shot = Instantiate(projectilePrefab, origin, projectilePrefab.transform.rotation, transform);
-            shot.name = arrow ? "Bow arrow" : "Water blast";
+            shot.name = "Witch Water Blast";
             shots.Add(shot);
-            shot.Launch(this, velocity, arrow);
+            shot.Launch(this, velocity, ProjectileKind.Witch);
         }
 
         public void UntrackProjectile(GardenProjectile shot) => shots.Remove(shot);
@@ -416,21 +424,18 @@ namespace Bloomfall.DrownedGarden
 
         public void Hurt(bool pit = false)
         {
-            if (Time.time < safeUntil)
+            if (!playerStats.CanTakeDamage)
             {
                 if (pit) JumpToCheckpoint();
                 return;
             }
-            health--;
-            safeUntil = Time.time + 1.1f;
+            playerStats.TakeDamage();
             PlayEffect("Aren_Hurt");
-            if (health == 0)
+            if (playerStats.Lives == 0 && playerStats.Health == PlayerStats.MaxHealth)
             {
-                lives--;
-                health = 3;
-                if (lives == 0)
+                if (playerStats.Lives == 0)
                 {
-                    lives = 3;
+                    playerStats.RestoreLives();
                     foreach (ReefCrab crab in crabs)
                         if (!restored) crab.ResetCrab();
                     Say("Out of lives. Your last shrine and progress are saved.", 4);
@@ -450,7 +455,7 @@ namespace Bloomfall.DrownedGarden
             if (index <= checkpoint) return;
             checkpoint = index;
 
-            health = 3;
+            playerStats.RestoreHealth();
             PlayerPrefs.SetInt(SavePrefix + "Checkpoint", index);
             PlayerPrefs.Save();
             LightShrines();
@@ -502,10 +507,24 @@ namespace Bloomfall.DrownedGarden
             return "Cross the ruins to the guardian";
         }
 
-        public bool HasNextScene => CanLoadScene(nextScene);
+        public bool HasNextScene => GetContinueBuildIndex() >= 0;
 
-        private static bool CanLoadScene(string name) =>
-            !string.IsNullOrEmpty(name) && Application.CanStreamedLevelBeLoaded(name);
+        private int GetContinueBuildIndex()
+        {
+            int journeyIndex = FindBuildIndex(journeyScene);
+            return journeyIndex >= 0 ? journeyIndex : FindBuildIndex(nextScene);
+        }
+
+        public static int FindBuildIndex(string sceneName)
+        {
+            if (string.IsNullOrEmpty(sceneName)) return -1;
+            for (int index = 0; index < SceneManager.sceneCountInBuildSettings; index++)
+            {
+                string path = SceneUtility.GetScenePathByBuildIndex(index);
+                if (System.IO.Path.GetFileNameWithoutExtension(path) == sceneName) return index;
+            }
+            return -1;
+        }
 
         public void Resume()
         {
@@ -516,10 +535,11 @@ namespace Bloomfall.DrownedGarden
 
         public void Continue()
         {
-            if (HasNextScene)
+            int destination = GetContinueBuildIndex();
+            if (destination >= 0)
             {
                 Time.timeScale = 1;
-                SceneManager.LoadScene(nextScene);
+                SceneManager.LoadScene(destination);
             }
             else Restart(true);
         }
@@ -555,7 +575,8 @@ namespace Bloomfall.DrownedGarden
         public void PlayEffect(string name)
         {
             AudioClip clip = GetClip("SFX_" + name);
-            if (clip) effects.PlayOneShot(clip);
+            if (AudioManager.Instance) AudioManager.Instance.PlayEffect(clip);
+            else if (effects && clip) effects.PlayOneShot(clip);
         }
 
         private void PlayMotionSound(bool jumped) => PlayEffect(jumped ? "Aren_Jump" : "Aren_Land");
@@ -567,9 +588,14 @@ namespace Bloomfall.DrownedGarden
                 : Time.time < regionalMusicUntil ? "RegionalEncounter"
                 : "DrownedGarden";
             AudioClip clip = GetClip("BGM_" + track);
-            if (!clip || ambience.clip == clip) return;
-            ambience.clip = clip;
-            ambience.Play();
+            if (!clip) return;
+            if (AudioManager.Instance) AudioManager.Instance.PlayMusic(clip);
+            else if (ambience && ambience.clip != clip)
+            {
+                ambience.clip = clip;
+                ambience.loop = true;
+                ambience.Play();
+            }
         }
 
     }

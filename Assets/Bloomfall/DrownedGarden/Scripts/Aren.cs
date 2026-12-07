@@ -47,7 +47,7 @@ namespace Bloomfall.DrownedGarden
             }
             if (movement != 0) Facing = movement < 0 ? -1 : 1;
             art.flipX = Facing < 0;
-            shootingPoint.localPosition = new Vector3(Facing * .51f, .11f, 0);
+            shootingPoint.localPosition = new Vector3(Facing * .72f, .26f, 0);
             strikeTime = Mathf.Max(0, strikeTime - Time.deltaTime);
             int state = strikeTime > 0 ? 3 : !grounded ? 2 : movement == 0 ? 0 : 1;
             animator.SetInteger(AnimationState, state);

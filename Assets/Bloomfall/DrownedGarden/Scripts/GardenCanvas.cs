@@ -1,4 +1,4 @@
-using System.Collections;
+﻿using System.Collections;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -13,6 +13,7 @@ namespace Bloomfall.DrownedGarden
         public GameObject hud, bossHealth, dialoguePanel;
         public Image healthFill, bossHealthFill;
         public TextMeshProUGUI pearlCounter, playerStatus, objective, prompt, notice;
+        private TextMeshProUGUI flowerCounter;
         public TextMeshProUGUI dialogueText, nextLabel;
         public GameObject pausePanel, resultsPanel;
         public TextMeshProUGUI finalScore;
@@ -26,12 +27,46 @@ namespace Bloomfall.DrownedGarden
         public void Bind(GardenLevel garden)
         {
             level = garden;
+            CreateFlowerCounter();
             EnsureClick(nextButton, NextSentence);
             EnsureClick(continueButton, ContinueGame);
             EnsureClick(replayButton, RestartChapter);
             EnsureClick(resumeButton, ResumeGame);
             EnsureClick(checkpointButton, RetryCheckpoint);
             EnsureClick(restartChapterButton, RestartChapter);
+        }
+
+        private void CreateFlowerCounter()
+        {
+            var iconObject = new GameObject("Bloom Flower Counter", typeof(RectTransform), typeof(CanvasRenderer), typeof(Image));
+            iconObject.transform.SetParent(canvasRect, false);
+            var iconRect = iconObject.GetComponent<RectTransform>();
+            iconRect.anchorMin = new Vector2(0, 1);
+            iconRect.anchorMax = new Vector2(0, 1);
+            iconRect.pivot = new Vector2(.5f, .5f);
+            iconRect.anchoredPosition = new Vector2(220, -34);
+            iconRect.sizeDelta = new Vector2(28, 28);
+
+            Image icon = iconObject.GetComponent<Image>();
+            icon.sprite = Resources.Load<Sprite>("BloomfallFlowerIcon");
+            icon.preserveAspect = true;
+            icon.raycastTarget = false;
+
+            var countObject = new GameObject("Flower Count", typeof(RectTransform), typeof(CanvasRenderer), typeof(TextMeshProUGUI));
+            countObject.transform.SetParent(iconObject.transform, false);
+            var countRect = countObject.GetComponent<RectTransform>();
+            countRect.anchorMin = Vector2.zero;
+            countRect.anchorMax = Vector2.one;
+            countRect.offsetMin = new Vector2(32, -2);
+            countRect.offsetMax = new Vector2(50, 2);
+            TextMeshProUGUI count = countObject.GetComponent<TextMeshProUGUI>();
+            count.text = "0";
+            count.font = playerStatus.font;
+            count.fontSize = playerStatus.fontSize;
+            count.color = Color.white;
+            count.alignment = TextAlignmentOptions.MidlineLeft;
+            count.raycastTarget = false;
+            flowerCounter = count;
         }
 
         private void EnsureClick(Button button, UnityAction action)
@@ -52,14 +87,15 @@ namespace Bloomfall.DrownedGarden
             if (EventSystem.current) EventSystem.current.SetSelectedGameObject(null);
         }
 
-        public void RefreshHud(bool visible, int pearls, int health, int lives, bool bow,
+        public void RefreshHud(bool visible, int pearls, int flowers, int health, int lives,
             string currentObjective, bool bossActive, float bossFraction)
         {
             hud.SetActive(visible);
             if (!visible) return;
             pearlCounter.SetText("{0}", pearls);
+            if (flowerCounter) flowerCounter.SetText("{0}", flowers);
             healthFill.fillAmount = health / 3f;
-            playerStatus.SetText(bow ? "{0} lives   Bow" : "{0} lives   Sword", lives);
+            playerStatus.SetText("{0} lives   {1} flowers", lives, flowers);
             objective.text = currentObjective;
             bossHealth.SetActive(bossActive);
             if (bossActive) bossHealthFill.fillAmount = bossFraction;

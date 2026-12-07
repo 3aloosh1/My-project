@@ -1,4 +1,4 @@
-using System.Collections.Generic;
+﻿using System.Collections.Generic;
 using System.IO;
 using UnityEditor;
 using UnityEditor.SceneManagement;
@@ -49,7 +49,7 @@ namespace Bloomfall.DrownedGarden
             Rigidbody2D bridge = CreateSwingingBridge(route);
             Platform(route, "Tide valve ledge", 35.05f, 37.65f, .21f, 3.35f);
             Platform(route, "Raised aqueduct", 43.15f, 47.15f, 2.55f, 4.8f);
-            Platform(route, "Ocean Guardian court", 48.75f, 70.05f, .72f, 4.8f);
+            Platform(route, "Ocean Guardian court", 48.75f, 70.05f, .72f, 6.2f);
             Wall(route, "Entrance boundary", -1.05f, 2, 14);
             Wall(route, "Eastern boundary", 70.35f, 2, 14);
 
@@ -92,6 +92,10 @@ namespace Bloomfall.DrownedGarden
             for (int i = 0; i < 11; i++)
                 Sprite("Chain link", "MaceChain", level.maceArm, 22.6f, 4.6f - i * .235f, .17f, .255f, 4);
             level.mace = Sprite("Spiked reef weight", "MaceBall", level.maceArm, 22.6f, 1.86f, 1.04f, 1.02f, 5);
+            var weightCollider = level.mace.gameObject.AddComponent<BoxCollider2D>();
+            weightCollider.isTrigger = true;
+            weightCollider.size = new Vector2(.92f, .92f);
+            level.mace.gameObject.AddComponent<ReefWeightHazard>();
             Sprite("Anchor cap", "MaceHinge", route, 22.6f, 4.71f, .61f, .50f, 6);
 
             level.lift = Object("Tide lift", route, 40.35f, -.69f).transform;
@@ -99,6 +103,9 @@ namespace Bloomfall.DrownedGarden
             var liftCollider = level.lift.gameObject.AddComponent<BoxCollider2D>();
             liftCollider.size = new Vector2(2.5f, .25f);
             liftCollider.offset = new Vector2(0, .03f);
+            level.liftArt.gameObject.AddComponent<BoxCollider2D>().size = new Vector2(2.5f, .25f);
+            var liftDeck = level.liftArt.gameObject.AddComponent<TideLiftDeck>();
+            liftDeck.movingRoot = level.lift;
             level.valve = Sprite("Trident valve", "Valve", interactives, 36.1f, 1.12f, .94f, 1.68f, 3);
 
             Vector2[] reefSpots =
@@ -152,6 +159,7 @@ namespace Bloomfall.DrownedGarden
             level.pearlFrames = Frames("Pearl", 4);
             level.projectilePrefab = AssetDatabase.LoadAssetAtPath<GameObject>(
                 Root + "/Prefabs/GardenProjectile.prefab").GetComponent<GardenProjectile>();
+            level.waterBallPrefab = AssetDatabase.LoadAssetAtPath<GameObject>(Root + "/Prefabs/WaterBall.prefab").GetComponent<GardenProjectile>();
             var pickups = new List<GardenLevel.Pickup>();
             foreach (Vector2 p in new[] { new Vector2(11.9f,1.49f), new Vector2(12.76f,1.49f), new Vector2(18.68f,2.37f),
                 new Vector2(22.55f,1.13f), new Vector2(28.23f,1.72f), new Vector2(36.95f,.89f),
@@ -176,6 +184,7 @@ namespace Bloomfall.DrownedGarden
                 new Color(.26f, .68f, 1f, .18f);
 
             level.aren = CreateAren(level.start.position, liftCollider);
+            level.playerStats = level.aren.GetComponent<PlayerStats>();
             var follow = cameraObject.AddComponent<CameraFollow>();
             follow.Target = level.aren.transform;
             follow.parallaxBackdrop = level.backdrop.transform;
@@ -189,10 +198,13 @@ namespace Bloomfall.DrownedGarden
                 Root + "/Prefabs/SeaWitch.prefab").GetComponent<SeaWitch>();
             level.guardianSpawner.spawnPoint = spawnPoint;
             level.guardianSpawner.level = level;
+            var audioManager = level.gameObject.AddComponent<AudioManager>();
             level.effects = level.gameObject.AddComponent<AudioSource>();
             level.effects.playOnAwake = false;
             level.ambience = level.gameObject.AddComponent<AudioSource>();
             level.ambience.playOnAwake = false;
+            audioManager.effectsSource = level.effects;
+            audioManager.musicSource = level.ambience;
 
             GameObject canvasPrefab = AssetDatabase.LoadAssetAtPath<GameObject>(Root + "/UI/GardenCanvas.prefab");
             var canvas = (GameObject)PrefabUtility.InstantiatePrefab(canvasPrefab, scene);
@@ -304,8 +316,9 @@ namespace Bloomfall.DrownedGarden
             body.interpolation = RigidbodyInterpolation2D.Interpolate;
             body.collisionDetectionMode = CollisionDetectionMode2D.Continuous;
             root.AddComponent<BoxCollider2D>().size = new Vector2(.63f, 1.32f);
+            root.AddComponent<PlayerStats>();
             Aren aren = root.AddComponent<Aren>();
-            aren.shootingPoint = Object("ShootingPoint", root.transform, position.x + .51f, position.y + .11f).transform;
+            aren.shootingPoint = Object("ShootingPoint", root.transform, position.x + .72f, position.y + .26f).transform;
             aren.art = Sprite("Aren animation", "ArenIdle0", root.transform, position.x, position.y + .1f, 1.38f, 1.58f, 15);
             AddAnimator(aren.art, "Aren");
             aren.lift = lift;

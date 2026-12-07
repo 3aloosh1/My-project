@@ -54,7 +54,7 @@ namespace Bloomfall.DrownedGarden
                         if (ranged)
                         {
                             Vector2 origin = (Vector2)transform.position + new Vector2(facing * 1.05f, .48f);
-                            level.Launch(origin, new Vector2(facing * 8.4f, 0), false);
+                            level.Launch(origin, new Vector2(facing * 8.4f, 0));
                         }
                         break;
                     case Phase.Attack:

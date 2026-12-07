@@ -5,19 +5,31 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 0
-    path: Assets/Scenes/SampleScene.unity
-    guid: 2cda990e2423bbf4892e6590ba056729
-  - enabled: 0
-    path: Assets/Bloomfall/DrownedGarden/Scenes/DrownedGarden.unity
-    guid: 6376655d32207122cd48bf08b70306df
-  - enabled: 0
+  - enabled: 1
+    path: Assets/Bloomfall/Opening/BloomfallOpening.unity
+    guid: a9b021c6f47e4ef8b31146065dd6d6aa
+  - enabled: 1
     path: Assets/Scenes/woods.unity
     guid: 25e0c810184c0274ea21afdc63ec8210
-  - enabled: 0
+  - enabled: 1
     path: Assets/Scenes/Cave.unity
     guid: a0c2d6e7048d6c0408cb2301d465d00b
   - enabled: 1
+    path: Assets/Bloomfall/DrownedGarden/Scenes/DrownedGarden.unity
+    guid: 6376655d32207122cd48bf08b70306df
+  - enabled: 1
+    path: Assets/Bloomfall/DrownedGarden/Scenes/JourneyToFrozenSanctuary.unity
+    guid: ccbbfa65dae4990e4ea29ae3a9bb0c48
+  - enabled: 1
+    path: Assets/Bloomfall/CityToSky/JourneyToSkyGarden.unity
+    guid: d5aea3a4732e4b079628cc1e4a3ed837
+  - enabled: 1
     path: Assets/Scenes/SKY GARDEN.unity
     guid: 84c9b3e42e84db54193a57d4cd747434
+  - enabled: 1
+    path: Assets/Bloomfall/Finale/BloomfallRestored.unity
+    guid: 47c479e5d1ce4ff682a3aaddf42f4573
+  - enabled: 0
+    path: Assets/Scenes/SampleScene.unity
+    guid: 2cda990e2423bbf4892e6590ba056729
   m_configObjects: {}
