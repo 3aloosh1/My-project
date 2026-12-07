@@ -31,21 +31,23 @@ public class PlayerController : MonoBehaviour
 
     void Update()
     {
+        if (Time.timeScale <= 0) return;
+        bool managed = Bloomfall.Navigation.MenuNavigation.ManagesGameplay;
         // Jump
-        if (Input.GetKeyDown(Spacebar) && Ground)
+        if ((Input.GetKeyDown(Spacebar) || (managed && Input.GetKeyDown(KeyCode.Space))) && Ground)
         {
             rb.velocity = new Vector2(rb.velocity.x, jumpHeight);
         }
 
         // Move left
-        if (Input.GetKey(L))
+        if (Input.GetKey(L) || (managed && Input.GetKey(KeyCode.LeftArrow)))
         {
             rb.velocity = new Vector2(-moveSpeed, rb.velocity.y);
             sr.flipX = true;
         }
 
         // Move right
-        if (Input.GetKey(R))
+        if (Input.GetKey(R) || (managed && Input.GetKey(KeyCode.RightArrow)))
         {
             rb.velocity = new Vector2(moveSpeed, rb.velocity.y);
             sr.flipX = false;

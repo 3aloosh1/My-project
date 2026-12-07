@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using Bloomfall.Navigation;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -66,6 +67,8 @@ namespace Bloomfall.DrownedGarden
 
         private void Start()
         {
+            if (MenuNavigation.FreshChapterEntry) ClearChapterProgress();
+            MenuNavigation.RegisterCheckpoint(RestartFromMenu);
             kingAnimator = king.GetComponent<Animator>();
             canvas.Bind(this);
             canvas.HideDialogue();
@@ -86,6 +89,7 @@ namespace Bloomfall.DrownedGarden
             ambience.loop = true;
             ambience.volume = .82f;
             effects.volume = .9f;
+            AudioSettingsManager.Bind(ambience, effects);
             aren.MotionSound += PlayMotionSound;
             UpdateMusic();
             JumpToCheckpoint();
@@ -102,10 +106,10 @@ namespace Bloomfall.DrownedGarden
         {
             if (finished)
             {
-                if (Input.GetKeyDown(KeyCode.Return)) Continue();
+                if (!MenuNavigation.ManagesGameplay && Input.GetKeyDown(KeyCode.Return)) Continue();
                 return;
             }
-            if (Input.GetKeyDown(KeyCode.Escape))
+            if (!MenuNavigation.ManagesGameplay && Input.GetKeyDown(KeyCode.Escape))
             {
                 paused = !paused;
                 dialogue = 0;
@@ -113,7 +117,7 @@ namespace Bloomfall.DrownedGarden
                 Time.timeScale = paused ? 0 : 1;
                 aren.ControlsEnabled = !paused;
             }
-            if (paused) return;
+            if (paused || Time.timeScale <= 0) return;
             AnimateWorld();
             if (dialogue > 0)
             {
@@ -156,7 +160,9 @@ namespace Bloomfall.DrownedGarden
 
         private void LateUpdate()
         {
-            canvas.RefreshMenus(paused, finished, pearls, flowers, finished && HasNextScene);
+            bool useSharedMenu = MenuNavigation.ManagesGameplay;
+            canvas.RefreshMenus(!useSharedMenu && paused, !useSharedMenu && finished, pearls, flowers,
+                !useSharedMenu && finished && HasNextScene);
             canvas.RefreshHud(!finished && !paused, pearls, health, lives, bow, Objective(),
                 Witch && Witch.Active, Witch ? (float)Witch.Health / Witch.maxHealth : 0);
             bool showGuidance = dialogue == 0 && !finished && !paused;
@@ -301,7 +307,7 @@ namespace Bloomfall.DrownedGarden
             {
                 finished = true;
                 aren.ControlsEnabled = false;
-                Time.timeScale = 0;
+                if (!MenuNavigation.CompleteChapter(seedTaken, restored)) Time.timeScale = 0;
             }
             else
             {
@@ -462,6 +468,16 @@ namespace Bloomfall.DrownedGarden
         {
             for (int i = 0; i < checkpointLamps.Length; i++)
                 checkpointLamps[i].color = i <= checkpoint ? turquoise : new Color(.69f, .37f, .78f);
+        }
+
+        private void RestartFromMenu()
+        {
+            dialogue = 0;
+            canvas.HideDialogue();
+            paused = false;
+            aren.ControlsEnabled = true;
+            health = 3;
+            JumpToCheckpoint();
         }
 
         private void JumpToCheckpoint()

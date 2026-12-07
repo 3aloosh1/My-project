@@ -39,7 +39,7 @@ namespace Bloomfall.DrownedGarden
         private void Update()
         {
             movement = 0;
-            if (ControlsEnabled)
+            if (ControlsEnabled && Time.timeScale > 0)
             {
                 if (Input.GetKey(KeyCode.A) || Input.GetKey(KeyCode.LeftArrow)) movement--;
                 if (Input.GetKey(KeyCode.D) || Input.GetKey(KeyCode.RightArrow)) movement++;

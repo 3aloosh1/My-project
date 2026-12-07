@@ -20,6 +20,7 @@ public class CameraZoom : MonoBehaviour
 
     void Update()
     {
+        if (Time.timeScale <= 0) return;
         float ScrollData = Input.GetAxis("Mouse ScrollWheel");
 
         TargetZoom -= ScrollData * ZoomSpeed;

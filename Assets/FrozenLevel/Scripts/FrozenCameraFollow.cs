@@ -25,7 +25,7 @@ public class FrozenCameraFollow : MonoBehaviour
 
     void LateUpdate()
     {
-        if (target == null) return;
+        if (target == null || Time.timeScale <= 0) return;
         targetZoom = Mathf.Clamp(targetZoom - Input.GetAxis("Mouse ScrollWheel") * zoomSpeed, minZoom, maxZoom);
         UpdateZoom();
         Vector3 desired = ClampToBackdrop(target.position + offset);

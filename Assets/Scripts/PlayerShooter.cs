@@ -7,7 +7,7 @@ public class PlayerShooter : MonoBehaviour
 
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.Space))
+        if (Time.timeScale > 0 && Input.GetKeyDown(KeyCode.Space))
         {
             Shoot();
         }

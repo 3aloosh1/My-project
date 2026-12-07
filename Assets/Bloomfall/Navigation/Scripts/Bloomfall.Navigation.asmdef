@@ -1,0 +1,5 @@
+{
+    "name": "Bloomfall.Navigation",
+    "rootNamespace": "Bloomfall.Navigation",
+    "references": ["UnityEngine.UI"]
+}

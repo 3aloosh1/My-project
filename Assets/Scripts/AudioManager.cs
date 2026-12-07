@@ -27,6 +27,7 @@ public class AudioManager : MonoBehaviour
         startingScene = gameObject.scene.path;
         if (musicOnlyInStartingScene)
             SceneManager.activeSceneChanged += OnSceneChanged;
+        Bloomfall.Navigation.AudioSettingsManager.Bind(musicSource, sfxSource);
         DontDestroyOnLoad(gameObject);
     }
 

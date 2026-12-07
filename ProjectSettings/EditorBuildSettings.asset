@@ -6,12 +6,21 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
-    guid: 2cda990e2423bbf4892e6590ba056729
+    path: Assets/Bloomfall/Navigation/Scenes/BloomfallOpening.unity
+    guid: c809816c6ba749358e000ecb45b7e67e
+  - enabled: 1
+    path: Assets/Scenes/Cave.unity
+    guid: a0c2d6e7048d6c0408cb2301d465d00b
   - enabled: 1
     path: Assets/Bloomfall/DrownedGarden/Scenes/DrownedGarden.unity
     guid: 6376655d32207122cd48bf08b70306df
   - enabled: 1
     path: Assets/FrozenSanctuary.unity
     guid: 9d102dd0eb5f0ea4dabf20b43de580d9
+  - enabled: 1
+    path: Assets/Scenes/woods.unity
+    guid: 25e0c810184c0274ea21afdc63ec8210
+  - enabled: 1
+    path: Assets/Scenes/SampleScene.unity
+    guid: 2cda990e2423bbf4892e6590ba056729
   m_configObjects: {}

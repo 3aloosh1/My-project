@@ -50,7 +50,7 @@ public class FrozenSnowlingAnimatorDriver : MonoBehaviour
         body.velocity = new Vector2(moving ? Mathf.Sign(offset.x) * moveSpeed : 0f, body.velocity.y);
     }
 
-    // Called at the contact frame of the Attack clip.
+    
     public void Strike()
     {
         striking = false;

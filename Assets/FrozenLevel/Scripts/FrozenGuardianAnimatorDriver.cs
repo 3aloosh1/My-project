@@ -50,13 +50,13 @@ public class FrozenGuardianAnimatorDriver : MonoBehaviour
         body.MovePosition(new Vector2(Mathf.MoveTowards(body.position.x, goal, chaseSpeed * Time.fixedDeltaTime), body.position.y));
     }
 
-    // Called by the throwing frame of the Snowball clip.
+    
     public void ReleaseSnowball()
     {
         if (CanAttack()) LaunchSnow((target.position - transform.position).normalized, 4250f, 1.2f);
     }
 
-    // Called by the exhale frame of the Ice Breath clip.
+    
     public void ReleaseIceBreath()
     {
         if (!CanAttack()) return;

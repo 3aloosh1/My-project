@@ -11,9 +11,11 @@ public class FrozenSeedPickup : MonoBehaviour
         GetComponent<Animator>().SetTrigger("Collected");
     }
 
-    // Called by the collection clip after the pulse finishes.
+   
     void HideCollectedSeed()
     {
         gameObject.SetActive(false);
+        var manager = FrozenSanctuaryManager.Instance;
+        if (manager) Bloomfall.Navigation.MenuNavigation.CompleteChapter(manager.seedCollected, manager.guardianRestored);
     }
 }

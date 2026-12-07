@@ -10,8 +10,7 @@ public class FrozenNPCDialogue : MonoBehaviour
     {
         if (!other.CompareTag("Player") || !dialogueManager.BeginDialogue(dialogue)) return;
 
-        // The placed sprite already faces left. Flip the renderer only when
-        // Aren approaches from the right, leaving the dialogue trigger in place.
+       
         GetComponent<SpriteRenderer>().flipX = other.bounds.center.x > transform.position.x;
         GetComponent<Collider2D>().enabled = false;
     }

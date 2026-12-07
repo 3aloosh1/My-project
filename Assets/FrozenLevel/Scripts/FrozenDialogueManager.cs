@@ -64,6 +64,13 @@ public class FrozenDialogueManager : MonoBehaviour
             return;
         }
 
+        CloseDialogue();
+    }
+
+    public void CloseDialogue()
+    {
+        if (!IsOpen) return;
+        StopAllCoroutines();
         IsOpen = false;
         dialogueBox.SetActive(false);
         playerRB.constraints = playerConstraints;

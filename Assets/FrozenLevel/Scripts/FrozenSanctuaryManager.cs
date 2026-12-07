@@ -1,4 +1,5 @@
 using System.Collections;
+using Bloomfall.Navigation;
 using UnityEngine;
 
 public class FrozenSanctuaryManager : MonoBehaviour
@@ -54,9 +55,14 @@ public class FrozenSanctuaryManager : MonoBehaviour
         GuardianMaxHealth = guardianHealth;
     }
 
+    void Start()
+    {
+        MenuNavigation.RegisterCheckpoint(RestartFromMenu);
+    }
+
     void Update()
     {
-        if (RunEnded) return;
+        if (RunEnded || Time.timeScale <= 0) return;
         if (walkwayCheckpoint != null && playerBody.position.x >= 24000f && playerBody.position.y >= 2200f)
             SetCheckpoint(walkwayCheckpoint);
         if (playerBody.position.y < fallDeathY) KillPlayerAtHazard();
@@ -102,8 +108,7 @@ public class FrozenSanctuaryManager : MonoBehaviour
         animation.SetTrigger("Defeated");
         yield return new WaitForSeconds(0.65f);
 
-        // Keeping a second Guardian in the arena looked like the invulnerable
-        // enemy was still present. Leave the arena clear after the defeat clip.
+  
         guardian.SetActive(false);
         foreach (GameObject enemy in snowlings)
             if (enemy != null && enemy.GetComponent<FrozenSnowlingAnimatorDriver>().enabled)
@@ -138,6 +143,19 @@ public class FrozenSanctuaryManager : MonoBehaviour
             return;
         }
 
+        RespawnAtCheckpoint();
+    }
+
+    private void RestartFromMenu()
+    {
+        if (RunEnded) return;
+        var player = aren.GetComponent<FrozenSanctuaryGameplay>();
+        if (player.dialogueManager) player.dialogueManager.CloseDialogue();
+        RespawnAtCheckpoint();
+    }
+
+    private void RespawnAtCheckpoint()
+    {
         playerHealth = maxHealth;
         spikeProtectionUntil = Time.time + respawnProtectionSeconds;
         damageProtectionUntil = spikeProtectionUntil;
@@ -181,7 +199,8 @@ public class FrozenSanctuaryManager : MonoBehaviour
         player.ResetAfterRespawn();
         player.enabled = false;
         playerBody.simulated = false;
-        hud.ShowEnding("Ice Seed collected\nFrozen Sanctuary complete", false);
+        if (!MenuNavigation.ManagesGameplay)
+            hud.ShowEnding("Ice Seed collected\nFrozen Sanctuary complete", false);
         return true;
     }
 

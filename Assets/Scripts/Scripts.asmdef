@@ -3,7 +3,8 @@
     "rootNamespace": "",
     "references": [
     "Unity.TextMeshPro",
-    "UnityEngine.UI"
+    "UnityEngine.UI",
+    "Bloomfall.Navigation"
 ],
     "includePlatforms": [],
     "excludePlatforms": [],

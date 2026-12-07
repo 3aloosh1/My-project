@@ -1,27 +1,24 @@
-using System.Collections;
-using System.Collections.Generic;
+using Bloomfall.Navigation;
 using UnityEngine;
 
 public class LevelManager : MonoBehaviour
 {
-  public GameObject CurrentCheckpoint;
-  
-      void Start()
-    {
-   
-    }
+    public GameObject CurrentCheckpoint;
 
-    // Update is called once per frame
-    void Update()
+    private void Start()
     {
-        
+        if (CurrentCheckpoint) MenuNavigation.RegisterCheckpoint(RespawnPlayer);
     }
 
     public void RespawnPlayer()
     {
-        FindObjectOfType<PlayerController>().transform.position = CurrentCheckpoint.transform.position;
-        
+        var player = FindObjectOfType<PlayerController>();
+        if (!player || !CurrentCheckpoint) return;
+        player.transform.position = CurrentCheckpoint.transform.position;
+        if (player.TryGetComponent(out Rigidbody2D body))
+        {
+            body.position = CurrentCheckpoint.transform.position;
+            body.velocity = Vector2.zero;
+        }
     }
-
-   
 }
