@@ -32,19 +32,20 @@ namespace Bloomfall.Navigation
 
         internal static void BuildControls(RectTransform root, UnityAction back)
         {
-            string[] keys = { "A / D  or  ← / →", "SPACE", "J", "E", "ESC", "ENTER" };
+            string[] keys = { "A / D  or  ← / →", "SPACE", "J", "K", "E", "ESC", "ENTER" };
             string[] actions =
             {
                 "Move Aren",
                 "Jump",
                 "Attack",
+                "Shoot",
                 "Interact or collect when prompted",
                 "Pause or go back",
                 "Confirm or continue"
             };
             for (int i = 0; i < keys.Length; i++)
             {
-                float y = .68f - i * .096f;
+                float y = .69f - i * .084f;
                 var key = MenuUI.Rect(root, "Input " + i, .14f, y, .29f, .072f);
                 MenuUI.Surface(key, MenuUI.Panel);
                 MenuUI.Label(MenuUI.Rect(key, "Key Label", 0, 0, 1, 1), keys[i], 21,
