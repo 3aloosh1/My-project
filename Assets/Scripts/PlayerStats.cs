@@ -1,3 +1,4 @@
+
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -6,105 +7,129 @@ using TMPro;
 
 public class PlayerStats : MonoBehaviour
 {
-public int health = 3;
-public int maxHealth = 3;
-public int lives = 3;
-public static int score = 0;
-public static bool Seed = false ;
-public TextMeshProUGUI scoreUI;
-public Image HealthBar;
-private float flickerTime = 0f;
-public float flickerDuration = 0.1f;
+    public int health = 3;
+    public int maxHealth = 3;
+    public int lives = 3;
 
-private SpriteRenderer sr;
-private CameraFollow cameraFollow;
+    public static int score = 0;
+    public static bool Seed = false;
 
-public bool isImmune = false;
-private float immunityTime = 0f;
-public float immunityDuration = 1.5f;
+    public TextMeshProUGUI scoreUI;
+    public Image HealthBar;
 
-[Header("Damage Feedback")]
-public Color hitFlashColor = Color.red;
-public float hitFlashDuration = 0.08f;
-public float hitShakeDuration = 0.15f;
-public float hitShakeMagnitude = 0.15f;
+    private float flickerTime = 0f;
+    public float flickerDuration = 0.1f;
 
-    // Start is called before the first frame update
+    private SpriteRenderer sr;
+    private CameraFollow cameraFollow;
+
+    public bool isImmune = false;
+    private float immunityTime = 0f;
+    public float immunityDuration = 1.5f;
+
+    [Header("Damage Feedback")]
+    public Color hitFlashColor = Color.red;
+    public float hitFlashDuration = 0.08f;
+    public float hitShakeDuration = 0.15f;
+    public float hitShakeMagnitude = 0.15f;
+
     void Start()
     {
+        sr = GetComponent<SpriteRenderer>();
 
+        if (Camera.main != null)
+            cameraFollow = Camera.main.GetComponent<CameraFollow>();
 
-    sr = GetComponent<SpriteRenderer>();
-    if (Camera.main != null)
-        cameraFollow = Camera.main.GetComponent<CameraFollow>();
-
+        if (HealthBar != null)
+            HealthBar.fillAmount = (float)health / maxHealth;
     }
 
-    // Update is called once per frame
     void Update()
     {
         if (isImmune == true)
-    {
-        SpriteFlicker();
-        immunityTime = immunityTime + Time.deltaTime;
-
-        if (immunityTime >= immunityDuration)
         {
-            isImmune = false;
-            sr.enabled = true;
+            SpriteFlicker();
+            immunityTime += Time.deltaTime;
+
+            if (immunityTime >= immunityDuration)
+            {
+                isImmune = false;
+
+                if (sr != null)
+                    sr.enabled = true;
+            }
+        }
+
+        if (scoreUI != null)
+        {
+            scoreUI.text = " " + score;
         }
     }
-    if (scoreUI != null)
-{
-    scoreUI.text = " " + score;
-}
-    }
+
     void SpriteFlicker()
-{
-    if (flickerTime < flickerDuration)
     {
-        flickerTime = flickerTime + Time.deltaTime;
+        if (sr == null)
+            return;
+
+        if (flickerTime < flickerDuration)
+        {
+            flickerTime += Time.deltaTime;
+        }
+        else
+        {
+            sr.enabled = !sr.enabled;
+            flickerTime = 0f;
+        }
     }
-    else if (flickerTime >= flickerDuration)
+
+    public void TakeDamage(int damage)
     {
-        sr.enabled = !(sr.enabled);
-        flickerTime = 0;
-    }
-}
-public void TakeDamage(int damage)
-{
-    if (isImmune == false)
-    {
-        health = health - damage;
+        if (isImmune)
+            return;
+
+        health -= damage;
+
         if (health < 0)
             health = 0;
-        if (HealthBar != null)
-            HealthBar.fillAmount = this.health/3f;
+
+        if (HealthBar != null && maxHealth > 0)
+            HealthBar.fillAmount = (float)health / maxHealth;
 
         if (sr != null)
             StartCoroutine(FlashEffect.Flash(sr, hitFlashColor, hitFlashDuration));
+
         if (cameraFollow != null)
             cameraFollow.Shake(hitShakeDuration, hitShakeMagnitude);
 
-        if (lives > 0 && health == 0)
+        if (health == 0)
         {
-            FindObjectOfType<LevelManager>().RespawnPlayer();
-            health = 3;
-            if (HealthBar != null)
-                HealthBar.fillAmount = this.health/3f;
-            lives--;
-        }
-        else if (lives == 0 && health == 0)
-        {
-            Debug.Log("Gameover");
-            Destroy(this.gameObject);
+            if (lives > 0)
+            {
+                LevelManager levelManager = FindObjectOfType<LevelManager>();
+
+                if (levelManager != null)
+                    levelManager.RespawnPlayer();
+                else
+                    Debug.LogWarning("LevelManager was not found!");
+
+                health = maxHealth;
+
+                if (HealthBar != null && maxHealth > 0)
+                    HealthBar.fillAmount = (float)health / maxHealth;
+
+                lives--;
+            }
+            else
+            {
+                Debug.Log("Gameover");
+                Destroy(gameObject);
+            }
         }
 
-        Debug.Log("Player Health:" + health.ToString());
-        Debug.Log("Player lives: " + lives.ToString());
+        Debug.Log("Player Health: " + health);
+        Debug.Log("Player lives: " + lives);
+
+        isImmune = true;
+        immunityTime = 0f;
     }
-
-    isImmune = true;
-    immunityTime = 0f;
-}
 }

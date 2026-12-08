@@ -9,6 +9,8 @@ public int damage = 1;
 public SpriteRenderer sr;
 public int maxHealth = 30;
 private int currentHealth;
+public Color hitFlashColor = Color.red;
+public float hitFlashDuration = 0.08f;
     // Start is called before the first frame update
     void Start()
     {
@@ -53,6 +55,9 @@ void OnTriggerEnter2D(Collider2D other)
     currentHealth -= damageAmount;
 
     Debug.Log("Enemy Health: " + currentHealth);
+
+    if (sr != null)
+        StartCoroutine(FlashEffect.Flash(sr, hitFlashColor, hitFlashDuration));
 
     if (currentHealth <= 0)
     {

@@ -7,6 +7,8 @@ TagManager:
   - Ground
   - checkpoint
   - DeadZone
+  - Wall
+  - Seed
   layers:
   - Default
   - TransparentFX

@@ -55,6 +55,14 @@ public class PlayerBullet : MonoBehaviour
             return;
         }
 
+        SentinelMob sentinel = other.GetComponentInParent<SentinelMob>();
+        if (sentinel != null)
+        {
+            sentinel.TakeDamage(damage);
+            Destroy(gameObject);
+            return;
+        }
+
         if (other.CompareTag("Wall"))
             Destroy(gameObject);
     }

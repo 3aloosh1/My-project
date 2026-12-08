@@ -2,7 +2,6 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-using UnityEngine;
 
 public class CollectSeed : MonoBehaviour
 {
@@ -12,9 +11,15 @@ public class CollectSeed : MonoBehaviour
     {
         if (other.tag == "Player")
         {
-            PlayerStats.lives++;
-            PlayerStats.Seed = true ;
-            AudioManager.Instance.PlayMusicSFX(heartSound);
+            PlayerStats stats = other.GetComponent<PlayerStats>();
+            if (stats != null)
+                stats.lives++;
+
+            PlayerStats.Seed = true;
+
+            if (AudioManager.Instance != null)
+                AudioManager.Instance.PlayMusicSFX(heartSound);
+
             Destroy(gameObject);
         }
     }
