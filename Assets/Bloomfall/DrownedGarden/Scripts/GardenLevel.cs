@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using Bloomfall.Navigation;
 
 namespace Bloomfall.DrownedGarden
 {
@@ -539,6 +540,8 @@ namespace Bloomfall.DrownedGarden
             if (destination >= 0)
             {
                 Time.timeScale = 1;
+                string destinationPath = SceneUtility.GetScenePathByBuildIndex(destination);
+                if (MenuNavigation.CompleteChapter(seedTaken, restored, destinationPath)) return;
                 SceneManager.LoadScene(destination);
             }
             else Restart(true);

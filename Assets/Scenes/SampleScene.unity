@@ -1517,6 +1517,7 @@ MonoBehaviour:
   seedsRequired: 1
   seedUI: {fileID: 0}
   uiFormat: 'Seeds: {0}/{1}'
+  advanceToNextBuildScene: 1
   onSeedCollected:
     m_PersistentCalls:
       m_Calls:

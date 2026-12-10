@@ -1,4 +1,4 @@
-﻿using System.Collections;
+using System.Collections;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -28,6 +28,12 @@ namespace Bloomfall.DrownedGarden
         {
             level = garden;
             CreateFlowerCounter();
+            CenterButtonLabel(nextButton);
+            CenterButtonLabel(continueButton);
+            CenterButtonLabel(replayButton);
+            CenterButtonLabel(resumeButton);
+            CenterButtonLabel(checkpointButton);
+            CenterButtonLabel(restartChapterButton);
             EnsureClick(nextButton, NextSentence);
             EnsureClick(continueButton, ContinueGame);
             EnsureClick(replayButton, RestartChapter);
@@ -116,6 +122,57 @@ namespace Bloomfall.DrownedGarden
             prompt.rectTransform.anchoredPosition = point;
         }
 
+        private static void CenterButtonLabel(Button button)
+        {
+            if (!button) return;
+
+            TextMeshProUGUI label = button.GetComponentInChildren<TextMeshProUGUI>(true);
+            if (!label && button.transform.parent)
+            {
+                string expected = NormalizeButtonLabelName(button.name);
+                TextMeshProUGUI[] candidates = button.transform.parent.GetComponentsInChildren<TextMeshProUGUI>(true);
+                foreach (TextMeshProUGUI candidate in candidates)
+                {
+                    if (!candidate) continue;
+                    Button candidateButton = candidate.GetComponentInParent<Button>();
+                    if (candidateButton && candidateButton != button) continue;
+                    if (NormalizeButtonLabelName(candidate.gameObject.name) == expected)
+                    {
+                        label = candidate;
+                        break;
+                    }
+                }
+            }
+            if (!label) return;
+
+            RectTransform rect = label.rectTransform;
+            if (rect.parent != button.transform) rect.SetParent(button.transform, false);
+            rect.anchorMin = Vector2.zero;
+            rect.anchorMax = Vector2.one;
+            rect.pivot = new Vector2(.5f, .5f);
+            rect.anchoredPosition = Vector2.zero;
+            rect.sizeDelta = Vector2.zero;
+            rect.offsetMin = new Vector2(8f, 2f);
+            rect.offsetMax = new Vector2(-8f, -2f);
+            rect.localScale = Vector3.one;
+            rect.localRotation = Quaternion.identity;
+
+            label.alignment = TextAlignmentOptions.Center;
+            label.horizontalAlignment = HorizontalAlignmentOptions.Center;
+            label.verticalAlignment = VerticalAlignmentOptions.Middle;
+            label.enableAutoSizing = true;
+            label.fontSize = 24f;
+            label.fontSizeMin = 16f;
+            label.fontSizeMax = 24f;
+            label.enableWordWrapping = false;
+            label.raycastTarget = false;
+        }
+
+        private static string NormalizeButtonLabelName(string value)
+        {
+            return value.Replace(" ", "").Replace("Button", "").Replace("button", "")
+                .Replace("Label", "").Replace("label", "").ToLowerInvariant();
+        }
         public void RefreshMenus(bool paused, bool finished, int pearls, int flowers, bool nextScene)
         {
             if ((paused && !pausePanel.activeSelf) || (finished && !resultsPanel.activeSelf))
@@ -126,6 +183,8 @@ namespace Bloomfall.DrownedGarden
             finalScore.SetText("{0} pearls, {1} bloom flowers", pearls, flowers);
             continueButton.gameObject.SetActive(nextScene);
             replayButton.GetComponent<RectTransform>().anchoredPosition = new Vector2(0, nextScene ? -93 : -68);
+            CenterButtonLabel(continueButton);
+            CenterButtonLabel(replayButton);
         }
 
         public void ResumeGame() => level.Resume();

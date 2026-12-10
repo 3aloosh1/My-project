@@ -1,0 +1,2257 @@
+fileFormatVersion: 2
+guid: 5634da630912dff4fa665edd1afd19b9
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 864
+        width: 70
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40d07192dfe69b047b619e8f6a344786
+      internalID: -48189764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 864
+        width: 68
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0457a940424a420448419537da578936
+      internalID: 742934525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 864
+        width: 68
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5296dcf8f09fa7e4099cde9b04b1f5aa
+      internalID: -607171058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 864
+        width: 69
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06e845307bdb1c840ac1616fadf7b4a2
+      internalID: -1806703979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 866
+        width: 69
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dab250b602c7bd240a3326128c9ecced
+      internalID: -1280015687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 865
+        width: 70
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe919a81c533bd34a88820b6cf273f74
+      internalID: 1037221849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 864
+        width: 67
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15f5618710d38f94aaee4db6a93f7a58
+      internalID: 1870988052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 864
+        width: 68
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa756c9ba6984e34d8938db193d1228a
+      internalID: 573785816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 865
+        width: 69
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b1e434a2e1830745a535ef61c4c88e6
+      internalID: -861325644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 865
+        width: 83
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df6dab6d194babd4fb584c59108f86a0
+      internalID: -143887574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 865
+        width: 79
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fa9486475b7d4d43b9048db62d03791
+      internalID: 348450518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 866
+        width: 72
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e75928d0bb88fc349beb00e3c8295466
+      internalID: -575398260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 867
+        width: 71
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd057c63ffaa70c49a6d740271c8bf60
+      internalID: 2028686342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 864
+        width: 98
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95be5b85e6c572344a1b3055bc7c9715
+      internalID: 1634433156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 864
+        width: 82
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 644571a7fe9b08445aed9d90dff1032f
+      internalID: -1114957611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 1362
+        y: 864
+        width: 79
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8ed5b7acafde254bb460d56f1fcf788
+      internalID: -1852994515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_16
+      rect:
+        serializedVersion: 2
+        x: 1431
+        y: 864
+        width: 78
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ab081fa8d2f34a40a6a1c5a5c10d627
+      internalID: -1340553986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_17
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 675
+        width: 78
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39c0f1f0ee424274a839831fe61579e3
+      internalID: 1799883245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_18
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 699
+        width: 64
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c78554001aa0d94abf084d67c49a4c4
+      internalID: 700005727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_19
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 725
+        width: 69
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf98915a8d2c5c9418f5a92a44251f23
+      internalID: 362823429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_20
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 701
+        width: 72
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1c76879e07e06545a56b126f4c94cd8
+      internalID: 1116533178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_21
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 675
+        width: 82
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c4118b336703744cac09c39ed8e0a90
+      internalID: -122062785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_22
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 669
+        width: 76
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6f65788f3842b34788ff630d267e3cc
+      internalID: 450936136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_23
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 670
+        width: 65
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7f2edf5a615452438d793db6a95dc15
+      internalID: -1176680011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_24
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 698
+        width: 62
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 366d0f15ca9d1294580f6bff64999d50
+      internalID: -225180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_25
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 717
+        width: 64
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d649b98866015f247904ec884acbaf75
+      internalID: 938435712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_26
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 701
+        width: 64
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67c9e1bc5994bc542874021b0c705a04
+      internalID: 1945135049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_27
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 670
+        width: 63
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1441a093c3f73494295dee20dac12c42
+      internalID: -2055527090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_28
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 679
+        width: 78
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce8ac68e342a9a54a88dc06e09f266e4
+      internalID: 641843829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_29
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 680
+        width: 76
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20dea9dbd02805f4bb1b43f70447d8b4
+      internalID: -1818094448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_30
+      rect:
+        serializedVersion: 2
+        x: 1130
+        y: 681
+        width: 75
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d0633993b347df4bb12a4e3de7aeb4e
+      internalID: -334286548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_31
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 675
+        width: 72
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 287a0fdcebfd3624090b1dd326aac6a6
+      internalID: -736330474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_32
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 675
+        width: 84
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38fb6a96ce6d3094284db38c08a6bdcc
+      internalID: -888963095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_33
+      rect:
+        serializedVersion: 2
+        x: 1373
+        y: 675
+        width: 82
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54a032d3ab03d06439d1b07af9ab8c60
+      internalID: 298252515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_34
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 675
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2acada4b538dc9143ae16add8bfd9c60
+      internalID: 919269592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_35
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 676
+        width: 33
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e30453497be04084abf70ea067613951
+      internalID: 911033037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_36
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 513
+        width: 104
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 806a358f36bdf5941980f2ee45c5e726
+      internalID: 226783058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_37
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 513
+        width: 103
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad1af259860447144a4f371ecc8a26dc
+      internalID: -1633700782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_38
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 513
+        width: 108
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2087b1ae2595a04caeb889162d4dd3e
+      internalID: 985921448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_39
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 513
+        width: 118
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13bbe4239e5f4d54f8c728480c484101
+      internalID: 797092175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_40
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 513
+        width: 98
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcfe7cc01b3bafb4ea627a6760f7cefe
+      internalID: -1398647250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_41
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 514
+        width: 86
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e68d6c2bf3dd6740aa68b30997a0461
+      internalID: 973873767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_42
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 514
+        width: 70
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25a6b7e98d6851049bc0c8ac9c66fd74
+      internalID: -536348642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_43
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 514
+        width: 100
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 549bccd7a637f424a81e70c4c94f066a
+      internalID: -391302851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_44
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 515
+        width: 78
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5672c88d71684d345a4fc7520788841c
+      internalID: -1664409809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_45
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 523
+        width: 107
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04d5e4e5044cd7749bc7f1f24042bf86
+      internalID: 805598945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_46
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 515
+        width: 120
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51b847b04b4f9d94db75987ec0dd9742
+      internalID: -893958880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_47
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 522
+        width: 118
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 897083c1099facb46a4f6af47b393c50
+      internalID: -1092919967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_48
+      rect:
+        serializedVersion: 2
+        x: 1253
+        y: 515
+        width: 113
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7f51d895c97402458d11ee9c1a3aa64
+      internalID: 262478124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_49
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 515
+        width: 79
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9d6ea1424c04a5498d55d79dd361ca4
+      internalID: -771223463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_50
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 513
+        width: 102
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ace81293fea93d4196479b33ebb8857
+      internalID: 463708626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_51
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 357
+        width: 120
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5aec3a20c5cf826439e87a8af867d90d
+      internalID: -72373107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_52
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 357
+        width: 119
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f700f3782d6797e428276510c3cc35ba
+      internalID: -366453153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_53
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 386
+        width: 85
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 493b3683edbe4c3408f121ee8903a212
+      internalID: 2138374258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_54
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 358
+        width: 131
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fca2725f559c13b4c803bbbe5ce62711
+      internalID: -322593169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_55
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 357
+        width: 128
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3763b94d7ad4edf40967c82590e7af74
+      internalID: -1843738327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_56
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 355
+        width: 136
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec7221d1613791640884b1d8adbe0be1
+      internalID: 1655949882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_57
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 356
+        width: 129
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e57e486872f39a4e97aac20771a3f8d
+      internalID: -1537686402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_58
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 369
+        width: 59
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d6d9dc6be6a6784b90959b868aa8822
+      internalID: -1882941282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_59
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 353
+        width: 197
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4431772feeb2fdb46a46165fc86a9d3a
+      internalID: 1083547240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_60
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 356
+        width: 115
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 477364d7efb02624da6caac2057409e3
+      internalID: 556931363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_61
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 352
+        width: 155
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d96b29847e1878443b71bb3eabc3836e
+      internalID: -1829741045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_62
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 355
+        width: 126
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9402dd8f6cbc744c8cf01023b1ea30d
+      internalID: 1066187507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_63
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 205
+        width: 116
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba1534b5354b95145b97974956291b2e
+      internalID: 324283200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_64
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 205
+        width: 110
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcc3130daa8a4dd4b931dac706b2d93b
+      internalID: 497167762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_65
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 206
+        width: 121
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7595693d6b3e48d4d828aa2650136125
+      internalID: 797022241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_66
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 206
+        width: 132
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c374c87b40b10534e8267ec3f9fe9ca3
+      internalID: -828715471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_67
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 204
+        width: 132
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e51368bf6539b84cbb768ede13e1723
+      internalID: -1267230249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_68
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 204
+        width: 147
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1d59b98768905c4a9754813ad9c0d6f
+      internalID: -1485996234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_69
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 204
+        width: 125
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d79d6b431c66c2e48a66dae84ba9c644
+      internalID: -1952301852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_70
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 203
+        width: 109
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4934e785474c07c4b9da65c640032c01
+      internalID: 202602027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_71
+      rect:
+        serializedVersion: 2
+        x: 1143
+        y: 203
+        width: 92
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3065a4b8aac441b4e8a97de51e261479
+      internalID: 659247130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_72
+      rect:
+        serializedVersion: 2
+        x: 1227
+        y: 277
+        width: 24
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08019f9ce81a6db43869a5c63796f578
+      internalID: -523781822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_73
+      rect:
+        serializedVersion: 2
+        x: 1252
+        y: 203
+        width: 91
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9da20d67884cda34c8c9f5cf3e12f5d8
+      internalID: -801811454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_74
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 280
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87bdf2829146b1c428120c6f5df2e812
+      internalID: -1187366506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_75
+      rect:
+        serializedVersion: 2
+        x: 1355
+        y: 203
+        width: 123
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7100e07cd73b7594d889b6adfac24e5d
+      internalID: -1399387368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_76
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 235
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b4a97627954b2849aedeace0ae0f4a0
+      internalID: 637768545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_77
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 239
+        width: 75
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fa30d85b4030ab4e814d35872eb7db2
+      internalID: -1483785510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_78
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 218
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f3f377862b692d4f9a0918d2b6bf99d
+      internalID: -1341149944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_79
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 49
+        width: 102
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d75c5c693d0280249a72a1472b29683a
+      internalID: -780793315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_80
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 48
+        width: 97
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd7f1025aa427e74ebb853ff250be68b
+      internalID: -2144114291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_81
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 44
+        width: 104
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9307c2d9be3c5c6489483bd2c41030d5
+      internalID: 1032974746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_82
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 44
+        width: 99
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8aebdc6eb0b0144f8df42fd67e34f20
+      internalID: 644230861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_83
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 143
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba351e5e812058c4e82b750c6fb46640
+      internalID: -2103058057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_84
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 43
+        width: 111
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcc196b58ab97854fba23429edc6d7a5
+      internalID: 886425620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_85
+      rect:
+        serializedVersion: 2
+        x: 1177
+        y: 41
+        width: 115
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60a8c403f52be0a42aae44c289b86408
+      internalID: 1300142059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_86
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 149
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 215f0af666f39b340ac186887d82ab8d
+      internalID: 1558001499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_87
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 41
+        width: 104
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33d62b1663f8fb34cbfea6386c42b7f3
+      internalID: 1588345115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_88
+      rect:
+        serializedVersion: 2
+        x: 1402
+        y: 41
+        width: 104
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd93ab17aae3e89488470b103fcd13bf
+      internalID: -1579897987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_89
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 150
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c53728cb2e8de84a88653547de62d4a
+      internalID: 886877624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_90
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 49
+        width: 108
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 907a254b9d87ca04e84bb498bba68911
+      internalID: -692502863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_91
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 50
+        width: 141
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61c667736fb05864c9892ab6a7394271
+      internalID: 1012494654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_92
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 50
+        width: 146
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 825998add49fcf541a50a992a9b10b02
+      internalID: 1805365178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_93
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 112
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a85b3d49e651aa4e9b0e39afc8a10f4
+      internalID: -849434856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_94
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 90
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 946d9ed2607ccff4db898aa74d1e8910
+      internalID: -67335306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_95
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 49
+        width: 140
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 877977fffe8c6da4a9508c440aea94ba
+      internalID: -36706435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_character_sprite_sheet_96
+      rect:
+        serializedVersion: 2
+        x: 1379
+        y: 83
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82f82609f024be0468811d0adeae903b
+      internalID: 684003284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      hero_character_sprite_sheet_83: -2103058057
+      hero_character_sprite_sheet_56: 1655949882
+      hero_character_sprite_sheet_53: 2138374258
+      hero_character_sprite_sheet_70: 202602027
+      hero_character_sprite_sheet_42: -536348642
+      hero_character_sprite_sheet_47: -1092919967
+      hero_character_sprite_sheet_32: -888963095
+      hero_character_sprite_sheet_89: 886877624
+      hero_character_sprite_sheet_44: -1664409809
+      hero_character_sprite_sheet_45: 805598945
+      hero_character_sprite_sheet_50: 463708626
+      hero_character_sprite_sheet_60: 556931363
+      hero_character_sprite_sheet_16: -1340553986
+      hero_character_sprite_sheet_62: 1066187507
+      hero_character_sprite_sheet_67: -1267230249
+      hero_character_sprite_sheet_6: 1870988052
+      hero_character_sprite_sheet_30: -334286548
+      hero_character_sprite_sheet_92: 1805365178
+      hero_character_sprite_sheet_38: 985921448
+      hero_character_sprite_sheet_43: -391302851
+      hero_character_sprite_sheet_64: 497167762
+      hero_character_sprite_sheet_80: -2144114291
+      hero_character_sprite_sheet_87: 1588345115
+      hero_character_sprite_sheet_85: 1300142059
+      hero_character_sprite_sheet_4: -1280015687
+      hero_character_sprite_sheet_39: 797092175
+      hero_character_sprite_sheet_63: 324283200
+      hero_character_sprite_sheet_51: -72373107
+      hero_character_sprite_sheet_36: 226783058
+      hero_character_sprite_sheet_0: -48189764
+      hero_character_sprite_sheet_12: 2028686342
+      hero_character_sprite_sheet_75: -1399387368
+      hero_character_sprite_sheet_25: 938435712
+      hero_character_sprite_sheet_58: -1882941282
+      hero_character_sprite_sheet_23: -1176680011
+      hero_character_sprite_sheet_7: 573785816
+      hero_character_sprite_sheet_17: 1799883245
+      hero_character_sprite_sheet_72: -523781822
+      hero_character_sprite_sheet_3: -1806703979
+      hero_character_sprite_sheet_20: 1116533178
+      hero_character_sprite_sheet_61: -1829741045
+      hero_character_sprite_sheet_94: -67335306
+      hero_character_sprite_sheet_69: -1952301852
+      hero_character_sprite_sheet_90: -692502863
+      hero_character_sprite_sheet_37: -1633700782
+      hero_character_sprite_sheet_2: -607171058
+      hero_character_sprite_sheet_29: -1818094448
+      hero_character_sprite_sheet_22: 450936136
+      hero_character_sprite_sheet_57: -1537686402
+      hero_character_sprite_sheet_52: -366453153
+      hero_character_sprite_sheet_71: 659247130
+      hero_character_sprite_sheet_86: 1558001499
+      hero_character_sprite_sheet_77: -1483785510
+      hero_character_sprite_sheet_40: -1398647250
+      hero_character_sprite_sheet_96: 684003284
+      hero_character_sprite_sheet_91: 1012494654
+      hero_character_sprite_sheet_8: -861325644
+      hero_character_sprite_sheet_33: 298252515
+      hero_character_sprite_sheet_78: -1341149944
+      hero_character_sprite_sheet_48: 262478124
+      hero_character_sprite_sheet_68: -1485996234
+      hero_character_sprite_sheet_34: 919269592
+      hero_character_sprite_sheet_59: 1083547240
+      hero_character_sprite_sheet_76: 637768545
+      hero_character_sprite_sheet_13: 1634433156
+      hero_character_sprite_sheet_9: -143887574
+      hero_character_sprite_sheet_24: -225180
+      hero_character_sprite_sheet_79: -780793315
+      hero_character_sprite_sheet_74: -1187366506
+      hero_character_sprite_sheet_21: -122062785
+      hero_character_sprite_sheet_35: 911033037
+      hero_character_sprite_sheet_95: -36706435
+      hero_character_sprite_sheet_18: 700005727
+      hero_character_sprite_sheet_15: -1852994515
+      hero_character_sprite_sheet_84: 886425620
+      hero_character_sprite_sheet_27: -2055527090
+      hero_character_sprite_sheet_66: -828715471
+      hero_character_sprite_sheet_11: -575398260
+      hero_character_sprite_sheet_14: -1114957611
+      hero_character_sprite_sheet_41: 973873767
+      hero_character_sprite_sheet_65: 797022241
+      hero_character_sprite_sheet_93: -849434856
+      hero_character_sprite_sheet_54: -322593169
+      hero_character_sprite_sheet_49: -771223463
+      hero_character_sprite_sheet_28: 641843829
+      hero_character_sprite_sheet_10: 348450518
+      hero_character_sprite_sheet_1: 742934525
+      hero_character_sprite_sheet_26: 1945135049
+      hero_character_sprite_sheet_73: -801811454
+      hero_character_sprite_sheet_55: -1843738327
+      hero_character_sprite_sheet_81: 1032974746
+      hero_character_sprite_sheet_19: 362823429
+      hero_character_sprite_sheet_82: 644230861
+      hero_character_sprite_sheet_5: 1037221849
+      hero_character_sprite_sheet_46: -893958880
+      hero_character_sprite_sheet_88: -1579897987
+      hero_character_sprite_sheet_31: -736330474
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

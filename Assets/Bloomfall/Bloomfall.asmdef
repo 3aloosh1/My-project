@@ -1,16 +1,17 @@
 {
-    "name": "Bloomfall",
-    "rootNamespace": "",
-    "references": [],
-    "includePlatforms": [],
-    "excludePlatforms": [],
-    "allowUnsafeCode": false,
-    "overrideReferences": false,
-    "precompiledReferences": [],
-    "autoReferenced": true,
-    "defineConstraints": [
-        "BLOOMFALL_ENABLED"
-    ],
-    "versionDefines": [],
-    "noEngineReferences": false
+  "name": "Bloomfall",
+  "rootNamespace": "",
+  "references": [
+    "Unity.TextMeshPro",
+    "UnityEngine.UI",
+    "Bloomfall.Navigation"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "versionDefines": [],
+  "noEngineReferences": false
 }

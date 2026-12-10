@@ -31,6 +31,7 @@ namespace Bloomfall.DrownedGarden
             Time.timeScale = 1;
             Cursor.lockState = CursorLockMode.None;
             Cursor.visible = true;
+            CenterActionLabel();
             currentImage.sprite = panels[0];
             caption.text = Captions[0];
             SetAlpha(currentImage, 0);
@@ -40,6 +41,50 @@ namespace Bloomfall.DrownedGarden
             if (music.clip) music.Play();
         }
 
+        private void CenterActionLabel()
+        {
+            if (!actionLabel) return;
+
+            Button actionButton = actionLabel.GetComponentInParent<Button>();
+            if (!actionButton)
+            {
+                for (Transform scope = actionLabel.transform.parent; scope && !actionButton; scope = scope.parent)
+                {
+                    foreach (Button candidate in scope.GetComponentsInChildren<Button>(true))
+                    {
+                        string name = candidate.name.ToLowerInvariant();
+                        if (name.Contains("skip") || name.Contains("replay"))
+                        {
+                            actionButton = candidate;
+                            break;
+                        }
+                    }
+                }
+            }
+
+            RectTransform rect = actionLabel.rectTransform;
+            if (actionButton && rect.parent != actionButton.transform)
+                rect.SetParent(actionButton.transform, false);
+            rect.anchorMin = Vector2.zero;
+            rect.anchorMax = Vector2.one;
+            rect.pivot = new Vector2(.5f, .5f);
+            rect.anchoredPosition = Vector2.zero;
+            rect.sizeDelta = Vector2.zero;
+            rect.offsetMin = new Vector2(6f, 2f);
+            rect.offsetMax = new Vector2(-6f, -2f);
+            rect.localScale = Vector3.one;
+            rect.localRotation = Quaternion.identity;
+
+            actionLabel.alignment = TextAlignmentOptions.Center;
+            actionLabel.horizontalAlignment = HorizontalAlignmentOptions.Center;
+            actionLabel.verticalAlignment = VerticalAlignmentOptions.Middle;
+            actionLabel.enableAutoSizing = true;
+            actionLabel.fontSize = 26f;
+            actionLabel.fontSizeMin = 20f;
+            actionLabel.fontSizeMax = 26f;
+            actionLabel.enableWordWrapping = false;
+            actionLabel.raycastTarget = false;
+        }
         private void Update()
         {
             if (leaving) return;

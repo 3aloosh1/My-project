@@ -1,7 +1,8 @@
-
 using System.Collections;
 using UnityEngine;
 using UnityEngine.Events;
+using UnityEngine.SceneManagement;
+using Bloomfall.Navigation;
 using TMPro;
 
 public class SeedCollector : MonoBehaviour
@@ -14,6 +15,9 @@ public class SeedCollector : MonoBehaviour
     [Header("UI")]
     public TextMeshProUGUI seedUI;
     public string uiFormat = "Seeds: {0}/{1}";
+
+    [Header("Scene Progression")]
+    public bool advanceToNextBuildScene;
 
     [Header("Events")]
     public UnityEvent onSeedCollected;
@@ -31,7 +35,6 @@ public class SeedCollector : MonoBehaviour
             defaultSeedUIColor = seedUI.color;
 
         UpdateUI();
-        Debug.Log("SeedCollector Started. Count = " + Count);
     }
 
     void OnTriggerEnter2D(Collider2D other)
@@ -39,9 +42,6 @@ public class SeedCollector : MonoBehaviour
         if (other.CompareTag("Seed"))
         {
             Count++;
-
-            Debug.Log("Seed Collected! Count = " + Count);
-
             UpdateUI();
             if (seedUI != null)
                 StartCoroutine(FlashSeedCounter());
@@ -51,14 +51,33 @@ public class SeedCollector : MonoBehaviour
             if (!allCollected && Count >= seedsRequired)
             {
                 allCollected = true;
-
-                Debug.Log("All Seeds Collected!");
-
                 onAllSeedsCollected?.Invoke();
+                if (advanceToNextBuildScene)
+                {
+                    string nextScene = null;
+                    string activePath = SceneManager.GetActiveScene().path;
+                    if (activePath == "Assets/Scenes/SampleScene.unity")
+                        nextScene = "Assets/Bloomfall/CityToSky/JourneyToSkyGarden.unity";
+                    else if (activePath == "Assets/Scenes/SKY GARDEN.unity")
+                        nextScene = "Assets/Bloomfall/Finale/BloomfallRestored.unity";
+
+                    if (!MenuNavigation.CompleteChapter(true, true, nextScene))
+                        AdvanceToNextBuildScene();
+                }
             }
 
             Destroy(other.gameObject);
         }
+    }
+
+    private void AdvanceToNextBuildScene()
+    {
+        int currentIndex = SceneManager.GetActiveScene().buildIndex;
+        int nextIndex = currentIndex + 1;
+        if (currentIndex >= 0 && nextIndex < SceneManager.sceneCountInBuildSettings)
+            SceneManager.LoadScene(nextIndex);
+        else
+            Debug.LogError("No next enabled scene is registered after " + SceneManager.GetActiveScene().name, this);
     }
 
     IEnumerator FlashSeedCounter()
@@ -72,13 +91,8 @@ public class SeedCollector : MonoBehaviour
 
     void UpdateUI()
     {
-        if (seedUI != null)
-        {
-            seedUI.text = string.Format(uiFormat, Count, seedsRequired);
-        }
-        else
-        {
-            Debug.LogWarning("Seed UI is NOT assigned in Inspector!");
-        }
+        // Some scenes update their seed icon through onSeedCollected instead of a TMP counter.
+        if (seedUI == null) return;
+        seedUI.text = string.Format(uiFormat, Count, seedsRequired);
     }
 }

@@ -1,0 +1,18 @@
+{
+  "name": "Bloomfall.DrownedGarden.Editor",
+  "rootNamespace": "Bloomfall.DrownedGarden",
+  "references": [
+    "Bloomfall"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

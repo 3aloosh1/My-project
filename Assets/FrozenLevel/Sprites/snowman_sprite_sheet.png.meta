@@ -1,0 +1,3247 @@
+fileFormatVersion: 2
+guid: ea196ff39677f264ea0520365b96f015
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 460
+        height: 886
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5df8a2696087f8443af7441b9d324ca7
+      internalID: 1743942769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 883
+        width: 7
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22f1b0f93f123f8428b4415a03483009
+      internalID: 2069650427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 419
+        width: 447
+        height: 468
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4aee00bf38d47cf4c9eca09e02b5d53f
+      internalID: -152293333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 0
+        width: 481
+        height: 887
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8c1f428ad3b4ff4b92406d2316919c3
+      internalID: -1048684396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 1362
+        y: 424
+        width: 398
+        height: 463
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11b2fbf398c984b42afd6299bda179f0
+      internalID: 429700853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 790
+        width: 88
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: baf6d4a33a808694cbd83308b6602560
+      internalID: 136945227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 822
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15fbb7295419ec24dba8f2d1ed9434c7
+      internalID: 23552479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 828
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f298af38fc3eb5549b32a46519482f01
+      internalID: -1874860080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 843
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: feaa0c7f1ad01534981f7f9ecf59d993
+      internalID: 108256523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 835
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a73f315cc589db4785f75e5f8bc8d72
+      internalID: 304831097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 822
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f30615be87db3eb488ece49ef3b1b2c8
+      internalID: 1938722084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 853
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d7a4c99845a014419cc575a2fc06a51
+      internalID: -136560150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 792
+        width: 16
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9248a607d49983449ce70f8546309af
+      internalID: -815697878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 748
+        width: 15
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84049163988e0cc49bdfb1c855f11238
+      internalID: -2130811951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 1710
+        y: 778
+        width: 46
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 204aeb25cedd708448c4e330f803eec6
+      internalID: 698264125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 758
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c1a2b26a57392241b6fd28dc22da9b0
+      internalID: 1618395089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_16
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 764
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a4b91d998742794a9140957da92a7d5
+      internalID: 1416331271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_17
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 762
+        width: 24
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c027a3adf21ed77458121142d69a6a2e
+      internalID: -494766201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_18
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 756
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdbcccf0198fd23499436b6e53cf0eb2
+      internalID: -131185706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_19
+      rect:
+        serializedVersion: 2
+        x: 1321
+        y: 732
+        width: 28
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 166179a90c79419488a2858ac51d09fa
+      internalID: 2101346577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_20
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 712
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c615aafebfe600c4fab353839603f731
+      internalID: -1635479027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_21
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 659
+        width: 68
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31020166e3ba45140a20d69612d73846
+      internalID: 694349104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_22
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 699
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c82552f42e65d247aecb8d2312419dc
+      internalID: 1442649452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_23
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 730
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cee3b2d7cc4b8984d94bd784e9f9b726
+      internalID: -1077005545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_24
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 687
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afb98494d6bc0734ea796d6c6321ae81
+      internalID: -1656130321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_25
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 703
+        width: 27
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7a7f6f16e97eef48b0908f9b02d39e1
+      internalID: -2021180924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_26
+      rect:
+        serializedVersion: 2
+        x: 1329
+        y: 673
+        width: 28
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69c84d4a5b7638845a8d05c1a00f4366
+      internalID: 1086364808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_27
+      rect:
+        serializedVersion: 2
+        x: 1329
+        y: 693
+        width: 14
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bf8f603b3f290e42b1e1d5086437479
+      internalID: -188846606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_28
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 699
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21534261c5a5b324a8ddbd50138f3457
+      internalID: -1396916203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_29
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 631
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1922e1e7cf5f6748916a82c91220796
+      internalID: -542353710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_30
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 633
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b2b688b839c7dd448ae700aab332d2a
+      internalID: 1796611954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_31
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 601
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df794cd5ffe3fde47980ca48da269a6b
+      internalID: -1708204408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_32
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 536
+        width: 32
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 584d08741c947d343a8d4ffd47c24976
+      internalID: -1997577421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_33
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 556
+        width: 5
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1638755cf88e09a4ba3c7f9e03d21112
+      internalID: 993160493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_34
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 549
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d16ee07df65a2945b4d70c2f63bed49
+      internalID: 1265415337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_35
+      rect:
+        serializedVersion: 2
+        x: 1331
+        y: 550
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0469b283be20cbf4e9d59dc5006fac53
+      internalID: 1236954493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_36
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 538
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 632c16f901d9687449edc89ba86000aa
+      internalID: 1005824976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_37
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 540
+        width: 4
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61ee0449247477c4a9485181786c202a
+      internalID: 1679086137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_38
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 506
+        width: 52
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9312e37c55a71f34eb6d7b9ccf4a6003
+      internalID: 436046474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_39
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 516
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bc6c7c11a2c05b4cb93c06437b9c899
+      internalID: 608219407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_40
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 510
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 254de410d0836664cae6dfa739069215
+      internalID: 2066169592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_41
+      rect:
+        serializedVersion: 2
+        x: 1348
+        y: 528
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fcce2df17d5a954e95d57f895aeb27e
+      internalID: 89748555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_42
+      rect:
+        serializedVersion: 2
+        x: 1404
+        y: 518
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9d35916851fedb469c556ad38994f1e
+      internalID: 1442025353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_43
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 508
+        width: 5
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9325d9aec16efa54987ec1a955927a3b
+      internalID: -340302487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_44
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 494
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efedc727443f7e34ebf343623bfca359
+      internalID: -196515065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_45
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 500
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eecf6fce8c6544c45bb290cbfb65cd37
+      internalID: -1328766360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_46
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 514
+        width: 5
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c76dd127eb4a8594a82193389993e247
+      internalID: 1256640857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_47
+      rect:
+        serializedVersion: 2
+        x: 1364
+        y: 484
+        width: 37
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37a079ce891471647b690a12ee37ce6e
+      internalID: 1720621258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_48
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 490
+        width: 5
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f66d8ff45e792c047b56b5b0ae2d6418
+      internalID: 1137410319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_49
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 476
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d74dddc0a700584b98311ea214700f8
+      internalID: -1515038560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_50
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 458
+        width: 22
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f31c9a428dd086419db95c128a3d9b7
+      internalID: -575624736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_51
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 492
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b074d059440baa849bc9eb7d7341870f
+      internalID: 1992383817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_52
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 490
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acc8157610035944c93f5da13039a97a
+      internalID: 1338339004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_53
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 484
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5dfd669ebdf93194392f821d57bee2d9
+      internalID: 29397416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_54
+      rect:
+        serializedVersion: 2
+        x: 1346
+        y: 466
+        width: 13
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd5b50fef0f72fa46a7d6f735cd9720e
+      internalID: -1383387205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_55
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 454
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd0e115f115bdcb4985b2a8cff641ee4
+      internalID: -1670242488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_56
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 470
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a9a734acb460614289606c6b4c6e2ac
+      internalID: 1599562205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_57
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 443
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d09b5c8a22019d9489cc6de45ccfe9bf
+      internalID: 1303081198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_58
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 434
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e64a5d548f98f4f4ab326520f5b0a969
+      internalID: -983602845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_59
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 0
+        width: 420
+        height: 449
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d91af301f9bccae4a9a2bf2b93c88213
+      internalID: 1016494493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_60
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 446
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdd528c9569f6b84c95bf75bcfb937cf
+      internalID: 1661374378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_61
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 443
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48b26c533b8ca95438486ea1504657bd
+      internalID: 371625341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_62
+      rect:
+        serializedVersion: 2
+        x: 1348
+        y: 0
+        width: 392
+        height: 453
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 207043ad2281a6642ba8ddcc0a8e27d2
+      internalID: 391205570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_63
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 445
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7fe50c43fc42fd4f923c0f527fafd31
+      internalID: 872921560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_64
+      rect:
+        serializedVersion: 2
+        x: 1727
+        y: 379
+        width: 29
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0865cbbe0021b8746b09b17db953c5c9
+      internalID: 1810194981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_65
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 421
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 477fbd52478ea6947821b476d46968de
+      internalID: -1628330458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_66
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 435
+        width: 5
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18399b8fa8470f04c84c4d3e8e644bc2
+      internalID: 590620547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_67
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 425
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 185085ee7f706d14e84a0f7a6f71a958
+      internalID: -1520025094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_68
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 427
+        width: 5
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75d58de2b8e35ab40b90692172813b01
+      internalID: 290659383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_69
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 371
+        width: 149
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6fbd0ace2ca3a0c479c9d5f0b4a920d7
+      internalID: -274315116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_70
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 389
+        width: 38
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a095ff881b3edc84ab5377504eaf27c9
+      internalID: 1930941869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_71
+      rect:
+        serializedVersion: 2
+        x: 1305
+        y: 423
+        width: 5
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56224fa3b71b0c045b4fe49c9f77da46
+      internalID: -1881419774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_72
+      rect:
+        serializedVersion: 2
+        x: 1315
+        y: 427
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d719db8e02f9b7e4b8235928ecae0c33
+      internalID: -1000322024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_73
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 403
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e52c2050df19e4246ad3edcabec6ee05
+      internalID: 1101573230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_74
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 404
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e61cbd466140e143bd1c5bb93b58328
+      internalID: -958059674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_75
+      rect:
+        serializedVersion: 2
+        x: 1267
+        y: 379
+        width: 37
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0b2d72d4347f9b4aaf38119aa02cc1b
+      internalID: -1294709714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_76
+      rect:
+        serializedVersion: 2
+        x: 1329
+        y: 401
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89209eb469b9e58408c297dc3d5eb8c5
+      internalID: -668508915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_77
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 379
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b2513119b574534b91ab7b0da29f724
+      internalID: 170088260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_78
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 383
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be68dec11b200114ebe233e186eaf650
+      internalID: -1934972688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_79
+      rect:
+        serializedVersion: 2
+        x: 1305
+        y: 373
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73ee04c1c82365a43af7dc46d097814e
+      internalID: 1499700693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_80
+      rect:
+        serializedVersion: 2
+        x: 1692
+        y: 375
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1516594bce423ef46863ca35db4d756b
+      internalID: 2013350978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_81
+      rect:
+        serializedVersion: 2
+        x: 1708
+        y: 393
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7a860c8172eb934a85d1a64e18d8d0b
+      internalID: 1142625385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_82
+      rect:
+        serializedVersion: 2
+        x: 1715
+        y: 359
+        width: 17
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 266acb9a1fdb2ba428925d6a69710201
+      internalID: -300937921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_83
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 365
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7829b66286be7cf4c898e3d7212bb04e
+      internalID: 1829043277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_84
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 361
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c091a6a4e10ef0409042d284a7c18ef
+      internalID: 1600860249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_85
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 347
+        width: 17
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efe873e0cf541274196431d9bb537137
+      internalID: 2129997788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_86
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 331
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f199bdd686edf7e4db9d3bd67ccd6dd4
+      internalID: -1211008035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_87
+      rect:
+        serializedVersion: 2
+        x: 1289
+        y: 337
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8acb6e290e4eb4488c34f6e1048abdf
+      internalID: -1786225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_88
+      rect:
+        serializedVersion: 2
+        x: 1321
+        y: 335
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 092085b6906fb6b409a610eb2fe4eadb
+      internalID: -1977635613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_89
+      rect:
+        serializedVersion: 2
+        x: 1352
+        y: 333
+        width: 29
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38552d754d697ff42b4c288f3547c7b4
+      internalID: 1366800114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_90
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 314
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de41510fbdafb814fbb141c6f55284d6
+      internalID: -1957318834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_91
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 316
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20643ca40038b3a4baadcd0492bc69a2
+      internalID: -1214684916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_92
+      rect:
+        serializedVersion: 2
+        x: 1321
+        y: 324
+        width: 5
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2629001ffe2a0f14ca1eae5db9a6bbac
+      internalID: 1794491906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_93
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 282
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bd03457f7733a84ab3eea066a20bdc0
+      internalID: 1850427014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_94
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 297
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91d6f391af5cb4744ad72bad66bee716
+      internalID: -1328897331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_95
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 280
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2cd7bfa2992abd842916c545d6a9e45d
+      internalID: -1131952612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_96
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 260
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dabc2dbad66d334468aedfdef3c37629
+      internalID: 1803468053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_97
+      rect:
+        serializedVersion: 2
+        x: 1321
+        y: 264
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36df0a10d8a92f54facd57d8fccd2320
+      internalID: -782825466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_98
+      rect:
+        serializedVersion: 2
+        x: 1329
+        y: 260
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49972656a42945f438de388ffa1676f7
+      internalID: -196072354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_99
+      rect:
+        serializedVersion: 2
+        x: 1396
+        y: 260
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 694600ca6e9083e4c91beb570e8a95cc
+      internalID: -304368044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_100
+      rect:
+        serializedVersion: 2
+        x: 1718
+        y: 184
+        width: 42
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3437f71c5cc38664ca03946b14dafc16
+      internalID: 1258726751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_101
+      rect:
+        serializedVersion: 2
+        x: 1721
+        y: 236
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef8f116b2fd658c429dcf81d3d5e2156
+      internalID: 1244545869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_102
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 186
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 010befa431513b04287ea23360bb58aa
+      internalID: 949393447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_103
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 195
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b26ec064841817f4ab09a2e7ef1f2044
+      internalID: -2031603981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_104
+      rect:
+        serializedVersion: 2
+        x: 1396
+        y: 189
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c15c12502c6a5047987850ee26aea46
+      internalID: 771817565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_105
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 179
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14398e4c446f01941ac023cdcfb8308d
+      internalID: 105459256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_106
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 177
+        width: 4
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b85f6393d0023354cb272dbafebfea8c
+      internalID: -1131562495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_107
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 173
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7042cf62a5a31de4da4c207beae46418
+      internalID: -756744562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_108
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 167
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a70891bcda746b64884fc91b12ca0402
+      internalID: -1529742850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_109
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 107
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3064690ca8a3eb6499088e0898734abb
+      internalID: 311677593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_110
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 87
+        width: 11
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c70ad01b99563f445a4c1c8bab356de3
+      internalID: 923119326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_111
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 97
+        width: 5
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7eabf049147b8924faeae854e016b906
+      internalID: 90998903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_112
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 89
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3ae38abb56c0cd419dd4699ac7e936a
+      internalID: -1746829877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_113
+      rect:
+        serializedVersion: 2
+        x: 1346
+        y: 76
+        width: 17
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 733ce372dc053ae4ba7458919b83b883
+      internalID: 1714323480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_114
+      rect:
+        serializedVersion: 2
+        x: 1716
+        y: 40
+        width: 50
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d98cf6439f1bf93498ec7c925e3b9df1
+      internalID: -1255225328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_115
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 88
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80b4105554260c64e9a9f98b70b9d97a
+      internalID: -1449038356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_116
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 16
+        width: 42
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7035d1b9a5be07846860c6427d74e0dc
+      internalID: -1240558504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_117
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 95
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 818d1191b3a71b34cb4388d385625720
+      internalID: -858612089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_118
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 54
+        width: 33
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d968ecec574d584d9fce1942825d7e5
+      internalID: 1086972508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_119
+      rect:
+        serializedVersion: 2
+        x: 1756
+        y: 81
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee052c994789a03498cedfcf0dd720e2
+      internalID: 529063815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_120
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 91
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3e9ef9efb61eef4fb4a5933cac14798
+      internalID: -1154699406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_121
+      rect:
+        serializedVersion: 2
+        x: 1364
+        y: 85
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55eb4aa1862afa04080e24f7a1f9161a
+      internalID: 2095028923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_122
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 10
+        width: 88
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7dcd104fbfa74a4faf936680e1849a2
+      internalID: 413243566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_123
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 81
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b99d62baf570e624882cb634fa72b989
+      internalID: -765452985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_124
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 70
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f57012ec54cd7254a8cc621813938949
+      internalID: 712080565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_125
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 69
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4af19ce36d3f4b409efdcdf8b76e00a
+      internalID: 1607058258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_126
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 66
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44a5e3765cedcd6438016ee7d3457100
+      internalID: -328514341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_127
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 38
+        width: 33
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e801814aa7836f479c1adcd0fff80b9
+      internalID: -2083402185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_128
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 55
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0b833c11e5f2fd4d807a47036f237ec
+      internalID: 417717287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_129
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 50
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7eeedadc7a1e0ae49bfc3b87cddb67d4
+      internalID: 177658125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_130
+      rect:
+        serializedVersion: 2
+        x: 1269
+        y: 7
+        width: 35
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2469807d57012334bb2aee1f1efe4483
+      internalID: -27430503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_131
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 36
+        width: 5
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4fdd8339f62a5643aa4f62ae204172e
+      internalID: 1566874711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_132
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 34
+        width: 4
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e30b6e3fae116a459e34f8e0e73dd81
+      internalID: -1534728066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_133
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 14
+        width: 50
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfd83f36b2a9a214bbc95073edf0897d
+      internalID: 1892152557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_134
+      rect:
+        serializedVersion: 2
+        x: 1331
+        y: 27
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f90e2ae7ab6f84408e4a36209622bf1
+      internalID: 1018798650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_135
+      rect:
+        serializedVersion: 2
+        x: 1388
+        y: 15
+        width: 13
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f18454ea24f339748bb46e71be788649
+      internalID: -1520396406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_136
+      rect:
+        serializedVersion: 2
+        x: 1725
+        y: 16
+        width: 35
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ef8fe91931185b4f885872ce637474c
+      internalID: -618245979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_137
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 22
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ff3a93cc4c78344fa778b8ca80bdf7c
+      internalID: 524894900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_138
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 12
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d7c4c668eaf0ae4c955f861a201fe94
+      internalID: -485649963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_139
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 22
+        width: 5
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c634cbed3e2fd2448a74a2539d67528f
+      internalID: 1923181222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_140
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 26
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 385a37bce827d084c977c141c7a050fd
+      internalID: 1315068169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: snowman_sprite_sheet_141
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 0
+        width: 26
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90960b25de71db9478ad227b19090df2
+      internalID: -1513745246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      snowman_sprite_sheet_44: -196515065
+      snowman_sprite_sheet_62: 391205570
+      snowman_sprite_sheet_102: 949393447
+      snowman_sprite_sheet_128: 417717287
+      snowman_sprite_sheet_37: 1679086137
+      snowman_sprite_sheet_7: -1874860080
+      snowman_sprite_sheet_105: 105459256
+      snowman_sprite_sheet_38: 436046474
+      snowman_sprite_sheet_35: 1236954493
+      snowman_sprite_sheet_71: -1881419774
+      snowman_sprite_sheet_80: 2013350978
+      snowman_sprite_sheet_51: 1992383817
+      snowman_sprite_sheet_137: 524894900
+      snowman_sprite_sheet_110: 923119326
+      snowman_sprite_sheet_14: 698264125
+      snowman_sprite_sheet_15: 1618395089
+      snowman_sprite_sheet_134: 1018798650
+      snowman_sprite_sheet_32: -1997577421
+      snowman_sprite_sheet_114: -1255225328
+      snowman_sprite_sheet_5: 136945227
+      snowman_sprite_sheet_33: 993160493
+      snowman_sprite_sheet_106: -1131562495
+      snowman_sprite_sheet_120: -1154699406
+      snowman_sprite_sheet_24: -1656130321
+      snowman_sprite_sheet_2: -152293333
+      snowman_sprite_sheet_3: -1048684396
+      snowman_sprite_sheet_52: 1338339004
+      snowman_sprite_sheet_82: -300937921
+      snowman_sprite_sheet_1: 2069650427
+      snowman_sprite_sheet_17: -494766201
+      snowman_sprite_sheet_90: -1957318834
+      snowman_sprite_sheet_8: 108256523
+      snowman_sprite_sheet_112: -1746829877
+      snowman_sprite_sheet_136: -618245979
+      snowman_sprite_sheet_75: -1294709714
+      snowman_sprite_sheet_126: -328514341
+      snowman_sprite_sheet_92: 1794491906
+      snowman_sprite_sheet_109: 311677593
+      snowman_sprite_sheet_140: 1315068169
+      snowman_sprite_sheet_139: 1923181222
+      snowman_sprite_sheet_117: -858612089
+      snowman_sprite_sheet_78: -1934972688
+      snowman_sprite_sheet_47: 1720621258
+      snowman_sprite_sheet_27: -188846606
+      snowman_sprite_sheet_74: -958059674
+      snowman_sprite_sheet_94: -1328897331
+      snowman_sprite_sheet_25: -2021180924
+      snowman_sprite_sheet_100: 1258726751
+      snowman_sprite_sheet_98: -196072354
+      snowman_sprite_sheet_19: 2101346577
+      snowman_sprite_sheet_133: 1892152557
+      snowman_sprite_sheet_57: 1303081198
+      snowman_sprite_sheet_12: -815697878
+      snowman_sprite_sheet_61: 371625341
+      snowman_sprite_sheet_23: -1077005545
+      snowman_sprite_sheet_107: -756744562
+      snowman_sprite_sheet_91: -1214684916
+      snowman_sprite_sheet_28: -1396916203
+      snowman_sprite_sheet_77: 170088260
+      snowman_sprite_sheet_34: 1265415337
+      snowman_sprite_sheet_104: 771817565
+      snowman_sprite_sheet_66: 590620547
+      snowman_sprite_sheet_49: -1515038560
+      snowman_sprite_sheet_18: -131185706
+      snowman_sprite_sheet_68: 290659383
+      snowman_sprite_sheet_22: 1442649452
+      snowman_sprite_sheet_95: -1131952612
+      snowman_sprite_sheet_20: -1635479027
+      snowman_sprite_sheet_65: -1628330458
+      snowman_sprite_sheet_76: -668508915
+      snowman_sprite_sheet_10: 1938722084
+      snowman_sprite_sheet_55: -1670242488
+      snowman_sprite_sheet_115: -1449038356
+      snowman_sprite_sheet_4: 429700853
+      snowman_sprite_sheet_103: -2031603981
+      snowman_sprite_sheet_42: 1442025353
+      snowman_sprite_sheet_48: 1137410319
+      snowman_sprite_sheet_43: -340302487
+      snowman_sprite_sheet_122: 413243566
+      snowman_sprite_sheet_30: 1796611954
+      snowman_sprite_sheet_16: 1416331271
+      snowman_sprite_sheet_96: 1803468053
+      snowman_sprite_sheet_113: 1714323480
+      snowman_sprite_sheet_60: 1661374378
+      snowman_sprite_sheet_86: -1211008035
+      snowman_sprite_sheet_53: 29397416
+      snowman_sprite_sheet_69: -274315116
+      snowman_sprite_sheet_132: -1534728066
+      snowman_sprite_sheet_130: -27430503
+      snowman_sprite_sheet_70: 1930941869
+      snowman_sprite_sheet_79: 1499700693
+      snowman_sprite_sheet_121: 2095028923
+      snowman_sprite_sheet_83: 1829043277
+      snowman_sprite_sheet_118: 1086972508
+      snowman_sprite_sheet_26: 1086364808
+      snowman_sprite_sheet_116: -1240558504
+      snowman_sprite_sheet_141: -1513745246
+      snowman_sprite_sheet_99: -304368044
+      snowman_sprite_sheet_6: 23552479
+      snowman_sprite_sheet_41: 89748555
+      snowman_sprite_sheet_9: 304831097
+      snowman_sprite_sheet_108: -1529742850
+      snowman_sprite_sheet_39: 608219407
+      snowman_sprite_sheet_31: -1708204408
+      snowman_sprite_sheet_0: 1743942769
+      snowman_sprite_sheet_131: 1566874711
+      snowman_sprite_sheet_59: 1016494493
+      snowman_sprite_sheet_11: -136560150
+      snowman_sprite_sheet_101: 1244545869
+      snowman_sprite_sheet_40: 2066169592
+      snowman_sprite_sheet_46: 1256640857
+      snowman_sprite_sheet_84: 1600860249
+      snowman_sprite_sheet_45: -1328766360
+      snowman_sprite_sheet_50: -575624736
+      snowman_sprite_sheet_81: 1142625385
+      snowman_sprite_sheet_89: 1366800114
+      snowman_sprite_sheet_58: -983602845
+      snowman_sprite_sheet_123: -765452985
+      snowman_sprite_sheet_124: 712080565
+      snowman_sprite_sheet_67: -1520025094
+      snowman_sprite_sheet_56: 1599562205
+      snowman_sprite_sheet_85: 2129997788
+      snowman_sprite_sheet_54: -1383387205
+      snowman_sprite_sheet_64: 1810194981
+      snowman_sprite_sheet_73: 1101573230
+      snowman_sprite_sheet_72: -1000322024
+      snowman_sprite_sheet_88: -1977635613
+      snowman_sprite_sheet_36: 1005824976
+      snowman_sprite_sheet_111: 90998903
+      snowman_sprite_sheet_135: -1520396406
+      snowman_sprite_sheet_127: -2083402185
+      snowman_sprite_sheet_138: -485649963
+      snowman_sprite_sheet_129: 177658125
+      snowman_sprite_sheet_87: -1786225
+      snowman_sprite_sheet_119: 529063815
+      snowman_sprite_sheet_29: -542353710
+      snowman_sprite_sheet_21: 694349104
+      snowman_sprite_sheet_97: -782825466
+      snowman_sprite_sheet_13: -2130811951
+      snowman_sprite_sheet_93: 1850427014
+      snowman_sprite_sheet_63: 872921560
+      snowman_sprite_sheet_125: 1607058258
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
